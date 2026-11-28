@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: e25bcb3a34abc6648a89c901245159b0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2394400769174074237
+    second: "Lata de Feij\xE3o em Pixel Art-4_0"
+  - first:
+      213: 8232537134562159645
+    second: "Lata de Feij\xE3o em Pixel Art-4_1"
+  - first:
+      213: -5073378059118567282
+    second: "Lata de Feij\xE3o em Pixel Art-4_2"
+  - first:
+      213: -3645474704196547482
+    second: "Lata de Feij\xE3o em Pixel Art-4_3"
+  - first:
+      213: 3044100808091097620
+    second: "Lata de Feij\xE3o em Pixel Art-4_4"
+  - first:
+      213: 7912368929269866977
+    second: "Lata de Feij\xE3o em Pixel Art-4_5"
+  - first:
+      213: 8513384601756450851
+    second: "Lata de Feij\xE3o em Pixel Art-4_6"
+  - first:
+      213: -4411097780829071921
+    second: "Lata de Feij\xE3o em Pixel Art-4_7"
+  - first:
+      213: 3059525895165431801
+    second: "Lata de Feij\xE3o em Pixel Art-4_8"
+  - first:
+      213: -1042704994417054062
+    second: "Lata de Feij\xE3o em Pixel Art-4_9"
+  - first:
+      213: 6730309193099518829
+    second: "Lata de Feij\xE3o em Pixel Art-4_10"
+  - first:
+      213: 5415597966933793082
+    second: "Lata de Feij\xE3o em Pixel Art-4_11"
+  - first:
+      213: 7246971347185339093
+    second: "Lata de Feij\xE3o em Pixel Art-4_12"
+  - first:
+      213: 245225604302134931
+    second: "Lata de Feij\xE3o em Pixel Art-4_13"
+  - first:
+      213: -3548050020623313827
+    second: "Lata de Feij\xE3o em Pixel Art-4_14"
+  - first:
+      213: 7009061849182343694
+    second: "Lata de Feij\xE3o em Pixel Art-4_15"
+  - first:
+      213: -7644470149475396107
+    second: "Lata de Feij\xE3o em Pixel Art-4_16"
+  - first:
+      213: -2972007323588633469
+    second: "Lata de Feij\xE3o em Pixel Art-4_17"
+  - first:
+      213: 6988641438886406743
+    second: "Lata de Feij\xE3o em Pixel Art-4_18"
+  - first:
+      213: 2617795832501890570
+    second: "Lata de Feij\xE3o em Pixel Art-4_19"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_0"
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 31
+        width: 1269
+        height: 963
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73fa8040de9a3120800000000000000
+      internalID: 2394400769174074237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_1"
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 936
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c2ac1f7e8df3270800000000000000
+      internalID: 8232537134562159645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_2"
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 943
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e802afef88db799b0800000000000000
+      internalID: -5073378059118567282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_3"
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 959
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c41b2321ca86dc0800000000000000
+      internalID: -3645474704196547482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_4"
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 933
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41adfbe7e81de3a20800000000000000
+      internalID: 3044100808091097620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_5"
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 895
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e1e7f0ae916ecd60800000000000000
+      internalID: 7912368929269866977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_6"
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 296
+        width: 389
+        height: 636
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32049ff703e952670800000000000000
+      internalID: 8513384601756450851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_7"
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 655
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc55b2870f1a8c2c0800000000000000
+      internalID: -4411097780829071921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_8"
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 551
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffc172779e957a20800000000000000
+      internalID: 3059525895165431801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_9"
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 513
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29eee3205519781f0800000000000000
+      internalID: -1042704994417054062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_10"
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 463
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d632e3b6d8cd66d50800000000000000
+      internalID: 6730309193099518829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_11"
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 351
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a399a6968a1182b40800000000000000
+      internalID: 5415597966933793082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_12"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 329
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da8a6e4b0a629460800000000000000
+      internalID: 7246971347185339093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_13"
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 319
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39e524a4367376300800000000000000
+      internalID: 245225604302134931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_14"
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 293
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d541e6bfd4bc2cec0800000000000000
+      internalID: -3548050020623313827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_15"
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 49
+        width: 67
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e029141cd90354160800000000000000
+      internalID: 7009061849182343694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_16"
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 77
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f51174b6e269e590800000000000000
+      internalID: -7644470149475396107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_17"
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 87
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cd3a7e51f41c6d0800000000000000
+      internalID: -2972007323588633469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_18"
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 55
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a266b7c54acf060800000000000000
+      internalID: 6988641438886406743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Lata de Feij\xE3o em Pixel Art-4_19"
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 73
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ee5c2a077445420800000000000000
+      internalID: 2617795832501890570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Lata de Feij\xE3o em Pixel Art-4_0": 2394400769174074237
+      "Lata de Feij\xE3o em Pixel Art-4_1": 8232537134562159645
+      "Lata de Feij\xE3o em Pixel Art-4_10": 6730309193099518829
+      "Lata de Feij\xE3o em Pixel Art-4_11": 5415597966933793082
+      "Lata de Feij\xE3o em Pixel Art-4_12": 7246971347185339093
+      "Lata de Feij\xE3o em Pixel Art-4_13": 245225604302134931
+      "Lata de Feij\xE3o em Pixel Art-4_14": -3548050020623313827
+      "Lata de Feij\xE3o em Pixel Art-4_15": 7009061849182343694
+      "Lata de Feij\xE3o em Pixel Art-4_16": -7644470149475396107
+      "Lata de Feij\xE3o em Pixel Art-4_17": -2972007323588633469
+      "Lata de Feij\xE3o em Pixel Art-4_18": 6988641438886406743
+      "Lata de Feij\xE3o em Pixel Art-4_19": 2617795832501890570
+      "Lata de Feij\xE3o em Pixel Art-4_2": -5073378059118567282
+      "Lata de Feij\xE3o em Pixel Art-4_3": -3645474704196547482
+      "Lata de Feij\xE3o em Pixel Art-4_4": 3044100808091097620
+      "Lata de Feij\xE3o em Pixel Art-4_5": 7912368929269866977
+      "Lata de Feij\xE3o em Pixel Art-4_6": 8513384601756450851
+      "Lata de Feij\xE3o em Pixel Art-4_7": -4411097780829071921
+      "Lata de Feij\xE3o em Pixel Art-4_8": 3059525895165431801
+      "Lata de Feij\xE3o em Pixel Art-4_9": -1042704994417054062
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1328 @@
+fileFormatVersion: 2
+guid: 7ac4f6c96349d0f4ebd014c2be7b2aa2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5454607708083303237
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_0"
+  - first:
+      213: 4358044891336317864
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_1"
+  - first:
+      213: 3897422415930810168
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_2"
+  - first:
+      213: 492407512783338876
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_3"
+  - first:
+      213: -2371407328135084538
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_4"
+  - first:
+      213: -6897454301088347266
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_5"
+  - first:
+      213: -4824939265209602386
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_6"
+  - first:
+      213: -7053150221365280568
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_7"
+  - first:
+      213: -3475065775905043454
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_8"
+  - first:
+      213: -2746027590321332064
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_9"
+  - first:
+      213: -6086342888273958481
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_10"
+  - first:
+      213: -1419892876400569037
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_11"
+  - first:
+      213: 31713065249577435
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_12"
+  - first:
+      213: -296984028522212037
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_13"
+  - first:
+      213: 1701987323883510563
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_14"
+  - first:
+      213: -3636939297956194737
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_15"
+  - first:
+      213: -7469521053481390477
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_16"
+  - first:
+      213: 7068912937474449229
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_17"
+  - first:
+      213: -5919708234738938054
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_18"
+  - first:
+      213: 7297390583195267846
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_19"
+  - first:
+      213: 343444441243257149
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_20"
+  - first:
+      213: -8544579806683745239
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_21"
+  - first:
+      213: -5128268955217601727
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_22"
+  - first:
+      213: 3228116606176941891
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_23"
+  - first:
+      213: -3986277355359175227
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_24"
+  - first:
+      213: -6380766379542957090
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_25"
+  - first:
+      213: 3425495396648831392
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_26"
+  - first:
+      213: 6352729621599314793
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_27"
+  - first:
+      213: 2252260624274328247
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_28"
+  - first:
+      213: -8448646895835358073
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_29"
+  - first:
+      213: 8733698042553805999
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_30"
+  - first:
+      213: -5748380204264802141
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_31"
+  - first:
+      213: 3214730791758173062
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_32"
+  - first:
+      213: 6699763351204567424
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_33"
+  - first:
+      213: -5850486421426993942
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_34"
+  - first:
+      213: 5669440254427722855
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_35"
+  - first:
+      213: -58379261591949382
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_36"
+  - first:
+      213: 2502250943293526817
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_37"
+  - first:
+      213: 1124688068839831020
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_38"
+  - first:
+      213: -7485028610195766492
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_39"
+  - first:
+      213: 2918801848268558639
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_40"
+  - first:
+      213: -56878652819833197
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_41"
+  - first:
+      213: -6993128755598711175
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_42"
+  - first:
+      213: -5607806435375727702
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_43"
+  - first:
+      213: 9040342185655492359
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_44"
+  - first:
+      213: -7331521647770475026
+    second: "Patinete El\xE9trico Pixelado Enferrujado-4_45"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 46
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543b96d8fc8a2bb40800000000000000
+      internalID: 5454607708083303237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_1"
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 1188
+        width: 49
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab9e4f1db2ea7c30800000000000000
+      internalID: 4358044891336317864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_2"
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1204
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f5331b90d661630800000000000000
+      internalID: 3897422415930810168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_3"
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1207
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d3f24260265d600800000000000000
+      internalID: 492407512783338876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_4"
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1205
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60600cc6991171fd0800000000000000
+      internalID: -2371407328135084538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_5"
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1205
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b83218bd15740a0800000000000000
+      internalID: -6897454301088347266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_6"
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1189
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaee85a4d4f5a0db0800000000000000
+      internalID: -4824939265209602386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_7"
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1188
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c00e0c2e3d2e1e90800000000000000
+      internalID: -7053150221365280568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_8"
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1186
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c0018a61616cfc0800000000000000
+      internalID: -3475065775905043454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_9"
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1189
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0a977a47624e9d0800000000000000
+      internalID: -2746027590321332064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_10"
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1155
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9a433d367f88ba0800000000000000
+      internalID: -6086342888273958481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_11"
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1173
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335590ba3f68b4ce0800000000000000
+      internalID: -1419892876400569037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_12"
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1171
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd990f46ddaa07000800000000000000
+      internalID: 31713065249577435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_13"
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1148
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3518fb7996e0ebf0800000000000000
+      internalID: -296984028522212037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_14"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 529
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b5b4c147cae9710800000000000000
+      internalID: 1701987323883510563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_15"
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 377
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4699a35afef68dc0800000000000000
+      internalID: -3636939297956194737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_16"
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 377
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ea0f45d2ee65890800000000000000
+      internalID: -7469521053481390477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_17"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 347
+        width: 5
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fd35a2dd2d91260800000000000000
+      internalID: 7068912937474449229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_18"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 320
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f4e6679b8f8dda0800000000000000
+      internalID: -5919708234738938054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_19"
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 310
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60372aa721a854560800000000000000
+      internalID: 7297390583195267846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_20"
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 306
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39036056e824c400800000000000000
+      internalID: 343444441243257149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_21"
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 315
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924b3abdfed8b6980800000000000000
+      internalID: -8544579806683745239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_22"
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 312
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b57935e8ab4d8b0800000000000000
+      internalID: -5128268955217601727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_23"
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 304
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34757b433f29ccc20800000000000000
+      internalID: 3228116606176941891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_24"
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 286
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cdf1a19dd5eda8c0800000000000000
+      internalID: -3986277355359175227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_25"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 302
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed33698d8c6f277a0800000000000000
+      internalID: -6380766379542957090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_26"
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 306
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a94df80aedc98f20800000000000000
+      internalID: 3425495396648831392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_27"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9636781ceed692850800000000000000
+      internalID: 6352729621599314793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_28"
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 290
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba8873da13a14f10800000000000000
+      internalID: 2252260624274328247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_29"
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 262
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78cd60d396060ca80800000000000000
+      internalID: -8448646895835358073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_30"
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 278
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faca1f9b814543970800000000000000
+      internalID: 8733698042553805999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_31"
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 280
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8b8e219a6a930b0800000000000000
+      internalID: -5748380204264802141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_32"
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 282
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683914b6f940d9c20800000000000000
+      internalID: 3214730791758173062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_33"
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 256
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0899ab365475afc50800000000000000
+      internalID: 6699763351204567424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_34"
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 196
+        width: 44
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4099fc895eecea0800000000000000
+      internalID: -5850486421426993942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_35"
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 250
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 764f6789fd5edae40800000000000000
+      internalID: 5669440254427722855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_36"
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 248
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abfef82fe58903ff0800000000000000
+      internalID: -58379261591949382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_37"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 176
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12395e5b9f7c9b220800000000000000
+      internalID: 2502250943293526817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_38"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 184
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5715af6d1bb9f00800000000000000
+      internalID: 1124688068839831020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_39"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 162
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42345abe226df1890800000000000000
+      internalID: -7485028610195766492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_40"
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 47
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f211dc701daa18820800000000000000
+      internalID: 2918801848268558639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_41"
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 65
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39efe57aa2de53ff0800000000000000
+      internalID: -56878652819833197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_42"
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 49
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97628fda27a63fe90800000000000000
+      internalID: -6993128755598711175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_43"
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 31
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aabb74a22c11d22b0800000000000000
+      internalID: -5607806435375727702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_44"
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 45
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f59ffe15fb57d70800000000000000
+      internalID: 9040342185655492359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Patinete El\xE9trico Pixelado Enferrujado-4_45"
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 33
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5ed89c7e3314a90800000000000000
+      internalID: -7331521647770475026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Patinete El\xE9trico Pixelado Enferrujado-4_0": 5454607708083303237
+      "Patinete El\xE9trico Pixelado Enferrujado-4_1": 4358044891336317864
+      "Patinete El\xE9trico Pixelado Enferrujado-4_10": -6086342888273958481
+      "Patinete El\xE9trico Pixelado Enferrujado-4_11": -1419892876400569037
+      "Patinete El\xE9trico Pixelado Enferrujado-4_12": 31713065249577435
+      "Patinete El\xE9trico Pixelado Enferrujado-4_13": -296984028522212037
+      "Patinete El\xE9trico Pixelado Enferrujado-4_14": 1701987323883510563
+      "Patinete El\xE9trico Pixelado Enferrujado-4_15": -3636939297956194737
+      "Patinete El\xE9trico Pixelado Enferrujado-4_16": -7469521053481390477
+      "Patinete El\xE9trico Pixelado Enferrujado-4_17": 7068912937474449229
+      "Patinete El\xE9trico Pixelado Enferrujado-4_18": -5919708234738938054
+      "Patinete El\xE9trico Pixelado Enferrujado-4_19": 7297390583195267846
+      "Patinete El\xE9trico Pixelado Enferrujado-4_2": 3897422415930810168
+      "Patinete El\xE9trico Pixelado Enferrujado-4_20": 343444441243257149
+      "Patinete El\xE9trico Pixelado Enferrujado-4_21": -8544579806683745239
+      "Patinete El\xE9trico Pixelado Enferrujado-4_22": -5128268955217601727
+      "Patinete El\xE9trico Pixelado Enferrujado-4_23": 3228116606176941891
+      "Patinete El\xE9trico Pixelado Enferrujado-4_24": -3986277355359175227
+      "Patinete El\xE9trico Pixelado Enferrujado-4_25": -6380766379542957090
+      "Patinete El\xE9trico Pixelado Enferrujado-4_26": 3425495396648831392
+      "Patinete El\xE9trico Pixelado Enferrujado-4_27": 6352729621599314793
+      "Patinete El\xE9trico Pixelado Enferrujado-4_28": 2252260624274328247
+      "Patinete El\xE9trico Pixelado Enferrujado-4_29": -8448646895835358073
+      "Patinete El\xE9trico Pixelado Enferrujado-4_3": 492407512783338876
+      "Patinete El\xE9trico Pixelado Enferrujado-4_30": 8733698042553805999
+      "Patinete El\xE9trico Pixelado Enferrujado-4_31": -5748380204264802141
+      "Patinete El\xE9trico Pixelado Enferrujado-4_32": 3214730791758173062
+      "Patinete El\xE9trico Pixelado Enferrujado-4_33": 6699763351204567424
+      "Patinete El\xE9trico Pixelado Enferrujado-4_34": -5850486421426993942
+      "Patinete El\xE9trico Pixelado Enferrujado-4_35": 5669440254427722855
+      "Patinete El\xE9trico Pixelado Enferrujado-4_36": -58379261591949382
+      "Patinete El\xE9trico Pixelado Enferrujado-4_37": 2502250943293526817
+      "Patinete El\xE9trico Pixelado Enferrujado-4_38": 1124688068839831020
+      "Patinete El\xE9trico Pixelado Enferrujado-4_39": -7485028610195766492
+      "Patinete El\xE9trico Pixelado Enferrujado-4_4": -2371407328135084538
+      "Patinete El\xE9trico Pixelado Enferrujado-4_40": 2918801848268558639
+      "Patinete El\xE9trico Pixelado Enferrujado-4_41": -56878652819833197
+      "Patinete El\xE9trico Pixelado Enferrujado-4_42": -6993128755598711175
+      "Patinete El\xE9trico Pixelado Enferrujado-4_43": -5607806435375727702
+      "Patinete El\xE9trico Pixelado Enferrujado-4_44": 9040342185655492359
+      "Patinete El\xE9trico Pixelado Enferrujado-4_45": -7331521647770475026
+      "Patinete El\xE9trico Pixelado Enferrujado-4_5": -6897454301088347266
+      "Patinete El\xE9trico Pixelado Enferrujado-4_6": -4824939265209602386
+      "Patinete El\xE9trico Pixelado Enferrujado-4_7": -7053150221365280568
+      "Patinete El\xE9trico Pixelado Enferrujado-4_8": -3475065775905043454
+      "Patinete El\xE9trico Pixelado Enferrujado-4_9": -2746027590321332064
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

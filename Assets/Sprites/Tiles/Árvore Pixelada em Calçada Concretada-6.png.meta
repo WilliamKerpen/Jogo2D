@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 49946ab0d42e76f40b5fb162e95f3d1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3078824559385065244
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_0"
+  - first:
+      213: 6544075330518233485
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_1"
+  - first:
+      213: 1963465355564093341
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_2"
+  - first:
+      213: 5284852947317199626
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_3"
+  - first:
+      213: -8200892417558508238
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_4"
+  - first:
+      213: 4902737675681122688
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_5"
+  - first:
+      213: -8126833161232002428
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_6"
+  - first:
+      213: -717623980544358284
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_7"
+  - first:
+      213: 6777726070714641213
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_8"
+  - first:
+      213: 2289020903218601769
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_9"
+  - first:
+      213: 7956740214940506733
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_10"
+  - first:
+      213: -4153739470877531023
+    second: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_11"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_0"
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 49
+        width: 1145
+        height: 1185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1735ebdf9e2aba20800000000000000
+      internalID: 3078824559385065244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_1"
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 931
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81bfe257d931da50800000000000000
+      internalID: 6544075330518233485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_2"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 924
+        width: 63
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f0f278651af3b10800000000000000
+      internalID: 1963465355564093341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_3"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 894
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03940751c1975940800000000000000
+      internalID: 5284852947317199626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_4"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 906
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d0b32ebc3903e80800000000000000
+      internalID: -8200892417558508238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_5"
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 899
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089c5e1b0f50a0440800000000000000
+      internalID: 4902737675681122688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_6"
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 882
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482d6e33c40b73f80800000000000000
+      internalID: -8126833161232002428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_7"
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 883
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4780a55bacc7a06f0800000000000000
+      internalID: -717623980544358284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_8"
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 883
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ba9dd83f15f0e50800000000000000
+      internalID: 6777726070714641213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_9"
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 883
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fd9cb326c34cf10800000000000000
+      internalID: 2289020903218601769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_10"
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 766
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6a1891a1150c6e60800000000000000
+      internalID: 7956740214940506733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_11"
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 626
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17463dc65f3fa56c0800000000000000
+      internalID: -4153739470877531023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_0": 3078824559385065244
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_1": 6544075330518233485
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_10": 7956740214940506733
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_11": -4153739470877531023
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_2": 1963465355564093341
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_3": 5284852947317199626
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_4": -8200892417558508238
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_5": 4902737675681122688
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_6": -8126833161232002428
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_7": -717623980544358284
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_8": 6777726070714641213
+      "\xC1rvore Pixelada em Cal\xE7ada Concretada-6_9": 2289020903218601769
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

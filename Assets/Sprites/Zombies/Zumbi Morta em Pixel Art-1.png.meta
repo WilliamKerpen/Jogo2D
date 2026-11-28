@@ -1,0 +1,626 @@
+fileFormatVersion: 2
+guid: 9c0b58ad0f0629f469d63a2b2091fd24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4048506126835309240
+    second: Zumbi Morta em Pixel Art-1_0
+  - first:
+      213: -6933092600529298530
+    second: Zumbi Morta em Pixel Art-1_1
+  - first:
+      213: -2658486590566330024
+    second: Zumbi Morta em Pixel Art-1_2
+  - first:
+      213: -4453340525691736476
+    second: Zumbi Morta em Pixel Art-1_3
+  - first:
+      213: -2384224853162543287
+    second: Zumbi Morta em Pixel Art-1_4
+  - first:
+      213: 56534118865001584
+    second: Zumbi Morta em Pixel Art-1_5
+  - first:
+      213: -5318139886658885191
+    second: Zumbi Morta em Pixel Art-1_6
+  - first:
+      213: -7019942954040706557
+    second: Zumbi Morta em Pixel Art-1_7
+  - first:
+      213: -4879141391501200979
+    second: Zumbi Morta em Pixel Art-1_8
+  - first:
+      213: 6926720535858808116
+    second: Zumbi Morta em Pixel Art-1_9
+  - first:
+      213: -3809531457957496751
+    second: Zumbi Morta em Pixel Art-1_10
+  - first:
+      213: -5283111817762250767
+    second: Zumbi Morta em Pixel Art-1_11
+  - first:
+      213: -9049375835219175214
+    second: Zumbi Morta em Pixel Art-1_12
+  - first:
+      213: 4071587904000394097
+    second: Zumbi Morta em Pixel Art-1_13
+  - first:
+      213: -8346471458168580123
+    second: Zumbi Morta em Pixel Art-1_14
+  - first:
+      213: 5901145280210147315
+    second: Zumbi Morta em Pixel Art-1_15
+  - first:
+      213: -95409478595368717
+    second: Zumbi Morta em Pixel Art-1_16
+  - first:
+      213: 584953652457657721
+    second: Zumbi Morta em Pixel Art-1_17
+  - first:
+      213: 4177442685765774283
+    second: Zumbi Morta em Pixel Art-1_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_0
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 23
+        width: 1960
+        height: 625
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8452df6a021d0d7c0800000000000000
+      internalID: -4048506126835309240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_1
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 634
+        width: 54
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9bdf8e4305b8cf90800000000000000
+      internalID: -6933092600529298530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_2
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 610
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8519729f7882b1bd0800000000000000
+      internalID: -2658486590566330024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_3
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 576
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46eea4ef26e8232c0800000000000000
+      internalID: -4453340525691736476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_4
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 580
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 947b692d02889eed0800000000000000
+      internalID: -2384224853162543287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_5
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 584
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c53a84b79d8c000800000000000000
+      internalID: 56534118865001584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_6
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 546
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b96cd523fb2236b0800000000000000
+      internalID: -5318139886658885191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_7
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 425
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ab5e89317249e90800000000000000
+      internalID: -7019942954040706557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_8
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 424
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da17aa651cec94cb0800000000000000
+      internalID: -4879141391501200979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_9
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 280
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4358446c0a7a02060800000000000000
+      internalID: 6926720535858808116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_10
+      rect:
+        serializedVersion: 2
+        x: 1711
+        y: 278
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15874cf9253d12bc0800000000000000
+      internalID: -3809531457957496751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_11
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 261
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ffdc99facd9ea6b0800000000000000
+      internalID: -5283111817762250767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_12
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 258
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d8d1ce9f982a6280800000000000000
+      internalID: -9049375835219175214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_13
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 248
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17388b160af218830800000000000000
+      internalID: 4071587904000394097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_14
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 192
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7dce72e606b2c80800000000000000
+      internalID: -8346471458168580123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_15
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 122
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f716e2ed5415e150800000000000000
+      internalID: 5901145280210147315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_16
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f82e10b5990daef0800000000000000
+      internalID: -95409478595368717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_17
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 79
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9755ec86f3c2e1800800000000000000
+      internalID: 584953652457657721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zumbi Morta em Pixel Art-1_18
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 33
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb6f9a5df149f930800000000000000
+      internalID: 4177442685765774283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zumbi Morta em Pixel Art-1_0: -4048506126835309240
+      Zumbi Morta em Pixel Art-1_1: -6933092600529298530
+      Zumbi Morta em Pixel Art-1_10: -3809531457957496751
+      Zumbi Morta em Pixel Art-1_11: -5283111817762250767
+      Zumbi Morta em Pixel Art-1_12: -9049375835219175214
+      Zumbi Morta em Pixel Art-1_13: 4071587904000394097
+      Zumbi Morta em Pixel Art-1_14: -8346471458168580123
+      Zumbi Morta em Pixel Art-1_15: 5901145280210147315
+      Zumbi Morta em Pixel Art-1_16: -95409478595368717
+      Zumbi Morta em Pixel Art-1_17: 584953652457657721
+      Zumbi Morta em Pixel Art-1_18: 4177442685765774283
+      Zumbi Morta em Pixel Art-1_2: -2658486590566330024
+      Zumbi Morta em Pixel Art-1_3: -4453340525691736476
+      Zumbi Morta em Pixel Art-1_4: -2384224853162543287
+      Zumbi Morta em Pixel Art-1_5: 56534118865001584
+      Zumbi Morta em Pixel Art-1_6: -5318139886658885191
+      Zumbi Morta em Pixel Art-1_7: -7019942954040706557
+      Zumbi Morta em Pixel Art-1_8: -4879141391501200979
+      Zumbi Morta em Pixel Art-1_9: 6926720535858808116
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

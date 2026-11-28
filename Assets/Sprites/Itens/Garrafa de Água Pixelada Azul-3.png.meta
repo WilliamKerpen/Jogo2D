@@ -1,0 +1,938 @@
+fileFormatVersion: 2
+guid: 44172e52e0211684885619938e39ad1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6474754037631972717
+    second: "Garrafa de \xC1gua Pixelada Azul-3_0"
+  - first:
+      213: 8037165644252108022
+    second: "Garrafa de \xC1gua Pixelada Azul-3_1"
+  - first:
+      213: 2581341522890479626
+    second: "Garrafa de \xC1gua Pixelada Azul-3_2"
+  - first:
+      213: 945216645692392673
+    second: "Garrafa de \xC1gua Pixelada Azul-3_3"
+  - first:
+      213: -2019198179870382217
+    second: "Garrafa de \xC1gua Pixelada Azul-3_4"
+  - first:
+      213: 9054947103244452871
+    second: "Garrafa de \xC1gua Pixelada Azul-3_5"
+  - first:
+      213: 8607380629403469369
+    second: "Garrafa de \xC1gua Pixelada Azul-3_6"
+  - first:
+      213: 8016474204559706393
+    second: "Garrafa de \xC1gua Pixelada Azul-3_7"
+  - first:
+      213: -2662977538265847166
+    second: "Garrafa de \xC1gua Pixelada Azul-3_8"
+  - first:
+      213: -7091765783329500576
+    second: "Garrafa de \xC1gua Pixelada Azul-3_9"
+  - first:
+      213: 4149167670747921503
+    second: "Garrafa de \xC1gua Pixelada Azul-3_10"
+  - first:
+      213: 2029396203904725959
+    second: "Garrafa de \xC1gua Pixelada Azul-3_11"
+  - first:
+      213: 4998755001609577127
+    second: "Garrafa de \xC1gua Pixelada Azul-3_12"
+  - first:
+      213: -3970290459176563639
+    second: "Garrafa de \xC1gua Pixelada Azul-3_13"
+  - first:
+      213: -5997770419754960067
+    second: "Garrafa de \xC1gua Pixelada Azul-3_14"
+  - first:
+      213: -7837035330966557102
+    second: "Garrafa de \xC1gua Pixelada Azul-3_15"
+  - first:
+      213: 8286222033839240884
+    second: "Garrafa de \xC1gua Pixelada Azul-3_16"
+  - first:
+      213: -6855355527819660038
+    second: "Garrafa de \xC1gua Pixelada Azul-3_17"
+  - first:
+      213: 3498522050365537232
+    second: "Garrafa de \xC1gua Pixelada Azul-3_18"
+  - first:
+      213: -2614290456603047633
+    second: "Garrafa de \xC1gua Pixelada Azul-3_19"
+  - first:
+      213: 5843988993574605752
+    second: "Garrafa de \xC1gua Pixelada Azul-3_20"
+  - first:
+      213: 6023484373854658582
+    second: "Garrafa de \xC1gua Pixelada Azul-3_21"
+  - first:
+      213: -948390023585055755
+    second: "Garrafa de \xC1gua Pixelada Azul-3_22"
+  - first:
+      213: -8768181997533463078
+    second: "Garrafa de \xC1gua Pixelada Azul-3_23"
+  - first:
+      213: -8616679128614926493
+    second: "Garrafa de \xC1gua Pixelada Azul-3_24"
+  - first:
+      213: 5579484785491148513
+    second: "Garrafa de \xC1gua Pixelada Azul-3_25"
+  - first:
+      213: -8121417606943607758
+    second: "Garrafa de \xC1gua Pixelada Azul-3_26"
+  - first:
+      213: 6865349141373900105
+    second: "Garrafa de \xC1gua Pixelada Azul-3_27"
+  - first:
+      213: 7691217010611456603
+    second: "Garrafa de \xC1gua Pixelada Azul-3_28"
+  - first:
+      213: 9041750105747807505
+    second: "Garrafa de \xC1gua Pixelada Azul-3_29"
+  - first:
+      213: -1296026142963944761
+    second: "Garrafa de \xC1gua Pixelada Azul-3_30"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_0"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 21
+        width: 917
+        height: 1383
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a8beae18d0526a0800000000000000
+      internalID: -6474754037631972717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_1"
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 1359
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4de9a129fb98f60800000000000000
+      internalID: 8037165644252108022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_2"
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1373
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a085ad34074c2d320800000000000000
+      internalID: 2581341522890479626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_3"
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1361
+        width: 43
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4084208851e1d00800000000000000
+      internalID: 945216645692392673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_4"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 975
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777e5bd14fd5af3e0800000000000000
+      internalID: -2019198179870382217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_5"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 921
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70486dc4a62a9ad70800000000000000
+      internalID: 9054947103244452871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_6"
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 901
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9360c2e141f837770800000000000000
+      internalID: 8607380629403469369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_7"
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 895
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9190dd1e0dc304f60800000000000000
+      internalID: 8016474204559706393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_8"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 845
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ae1dab9043b0bd0800000000000000
+      internalID: -2662977538265847166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_9"
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 793
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0621066089cf49d90800000000000000
+      internalID: -7091765783329500576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_10"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 815
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5cf678630ec49930800000000000000
+      internalID: 4149167670747921503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_11"
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 801
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c37442681dd92c10800000000000000
+      internalID: 2029396203904725959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_12"
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 801
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a2652e70352f5540800000000000000
+      internalID: 4998755001609577127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_13"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 737
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c88a5ecd1b6e8c0800000000000000
+      internalID: -3970290459176563639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_14"
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 689
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bf82ea493a3cca0800000000000000
+      internalID: -5997770419754960067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_15"
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 649
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e6d8d83e14d3390800000000000000
+      internalID: -7837035330966557102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_16"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 594
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6b00999039ef270800000000000000
+      internalID: 8286222033839240884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_17"
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 597
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af47c4bf772ecd0a0800000000000000
+      internalID: -6855355527819660038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_18"
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 597
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dbb8e2d44f3d8030800000000000000
+      internalID: 3498522050365537232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_19"
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 601
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f294b7a4eac28bbd0800000000000000
+      internalID: -2614290456603047633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_20"
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 447
+        width: 25
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b39e41e6050a1150800000000000000
+      internalID: 5843988993574605752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_21"
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 447
+        width: 9
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61029bdcf17b79350800000000000000
+      internalID: 6023484373854658582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_22"
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 423
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb30bf5c44a6d2f0800000000000000
+      internalID: -948390023585055755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_23"
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 351
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addfa07dde8215680800000000000000
+      internalID: -8768181997533463078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_24"
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 315
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36782635cf76b6880800000000000000
+      internalID: -8616679128614926493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_25"
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 273
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee75ecd9df4e6d40800000000000000
+      internalID: 5579484785491148513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_26"
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 192
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234f58137bdea4f80800000000000000
+      internalID: -8121417606943607758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_27"
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 143
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945df9e7bae964f50800000000000000
+      internalID: 6865349141373900105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_28"
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 143
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a00ff0f11bcba60800000000000000
+      internalID: 7691217010611456603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_29"
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 142
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dd2f0e0dfba7d70800000000000000
+      internalID: 9041750105747807505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Garrafa de \xC1gua Pixelada Azul-3_30"
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 144
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2b301f617930ee0800000000000000
+      internalID: -1296026142963944761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Garrafa de \xC1gua Pixelada Azul-3_0": -6474754037631972717
+      "Garrafa de \xC1gua Pixelada Azul-3_1": 8037165644252108022
+      "Garrafa de \xC1gua Pixelada Azul-3_10": 4149167670747921503
+      "Garrafa de \xC1gua Pixelada Azul-3_11": 2029396203904725959
+      "Garrafa de \xC1gua Pixelada Azul-3_12": 4998755001609577127
+      "Garrafa de \xC1gua Pixelada Azul-3_13": -3970290459176563639
+      "Garrafa de \xC1gua Pixelada Azul-3_14": -5997770419754960067
+      "Garrafa de \xC1gua Pixelada Azul-3_15": -7837035330966557102
+      "Garrafa de \xC1gua Pixelada Azul-3_16": 8286222033839240884
+      "Garrafa de \xC1gua Pixelada Azul-3_17": -6855355527819660038
+      "Garrafa de \xC1gua Pixelada Azul-3_18": 3498522050365537232
+      "Garrafa de \xC1gua Pixelada Azul-3_19": -2614290456603047633
+      "Garrafa de \xC1gua Pixelada Azul-3_2": 2581341522890479626
+      "Garrafa de \xC1gua Pixelada Azul-3_20": 5843988993574605752
+      "Garrafa de \xC1gua Pixelada Azul-3_21": 6023484373854658582
+      "Garrafa de \xC1gua Pixelada Azul-3_22": -948390023585055755
+      "Garrafa de \xC1gua Pixelada Azul-3_23": -8768181997533463078
+      "Garrafa de \xC1gua Pixelada Azul-3_24": -8616679128614926493
+      "Garrafa de \xC1gua Pixelada Azul-3_25": 5579484785491148513
+      "Garrafa de \xC1gua Pixelada Azul-3_26": -8121417606943607758
+      "Garrafa de \xC1gua Pixelada Azul-3_27": 6865349141373900105
+      "Garrafa de \xC1gua Pixelada Azul-3_28": 7691217010611456603
+      "Garrafa de \xC1gua Pixelada Azul-3_29": 9041750105747807505
+      "Garrafa de \xC1gua Pixelada Azul-3_3": 945216645692392673
+      "Garrafa de \xC1gua Pixelada Azul-3_30": -1296026142963944761
+      "Garrafa de \xC1gua Pixelada Azul-3_4": -2019198179870382217
+      "Garrafa de \xC1gua Pixelada Azul-3_5": 9054947103244452871
+      "Garrafa de \xC1gua Pixelada Azul-3_6": 8607380629403469369
+      "Garrafa de \xC1gua Pixelada Azul-3_7": 8016474204559706393
+      "Garrafa de \xC1gua Pixelada Azul-3_8": -2662977538265847166
+      "Garrafa de \xC1gua Pixelada Azul-3_9": -7091765783329500576
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
