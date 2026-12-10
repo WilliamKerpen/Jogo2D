@@ -1,0 +1,756 @@
+fileFormatVersion: 2
+guid: 5c6c3846fbb51a446a7d96d1f80ed05d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -206034387423473196
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_0"
+  - first:
+      213: 5940077972108613351
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_1"
+  - first:
+      213: -3573684099286857989
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_2"
+  - first:
+      213: -4969476805993226140
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_3"
+  - first:
+      213: 1273009140008075711
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_4"
+  - first:
+      213: -3478199029208170189
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_5"
+  - first:
+      213: 3852321481731938208
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_6"
+  - first:
+      213: 1317950345108338533
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_7"
+  - first:
+      213: 5694732194547509185
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_8"
+  - first:
+      213: -6958168661838261439
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_9"
+  - first:
+      213: -3336791926697081156
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_10"
+  - first:
+      213: 5638790113663021846
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_11"
+  - first:
+      213: -9154531894174105187
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_12"
+  - first:
+      213: 5844345861277124709
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_13"
+  - first:
+      213: 8746287717267899311
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_14"
+  - first:
+      213: 8500901341297659864
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_15"
+  - first:
+      213: 5364278313154621716
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_16"
+  - first:
+      213: 3509463934240665396
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_17"
+  - first:
+      213: 3183550369833064744
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_18"
+  - first:
+      213: -261473409184108530
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_19"
+  - first:
+      213: 6796016417651165254
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_20"
+  - first:
+      213: 1043740291414409955
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_21"
+  - first:
+      213: -2579269326080377654
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_22"
+  - first:
+      213: -7926649054274530668
+    second: "Ambul\xE2ncia RTW em Pixel Art-3_23"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1774
+        height: 887
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1db16f0d4042df0800000000000000
+      internalID: -206034387423473196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_1"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 199
+        width: 5
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e618a991756f6250800000000000000
+      internalID: 5940077972108613351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_2"
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 33
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf68b82fe39b76ec0800000000000000
+      internalID: -3573684099286857989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_3"
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 38
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4602b33ac2fd80bb0800000000000000
+      internalID: -4969476805993226140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_4"
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 33
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1c1027113aaa110800000000000000
+      internalID: 1273009140008075711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_5"
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 29
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33140f54964fabfc0800000000000000
+      internalID: -3478199029208170189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_6"
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 31
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a71d372af1367530800000000000000
+      internalID: 3852321481731938208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_7"
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 0
+        width: 84
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56739c72bdc4a4210800000000000000
+      internalID: 1317950345108338533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_8"
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 35
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c72cfa42c0c70f40800000000000000
+      internalID: 5694732194547509185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_9"
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 25
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14310efc77e9f6f90800000000000000
+      internalID: -6958168661838261439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_10"
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 35
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb644d7fb6551b1d0800000000000000
+      internalID: -3336791926697081156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_11"
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6137ed79bb1014e40800000000000000
+      internalID: 5638790113663021846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_12"
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91c4cabeb194f080800000000000000
+      internalID: -9154531894174105187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_13"
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 13
+        width: 58
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56882fd98994b1150800000000000000
+      internalID: 5844345861277124709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_14"
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 17
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa38d1bc65e016970800000000000000
+      internalID: 8746287717267899311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_15"
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 15
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df40beeab449f570800000000000000
+      internalID: 8500901341297659864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_16"
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 13
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411b9e364beb17a40800000000000000
+      internalID: 5364278313154621716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_17"
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 15
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fa570bade14b030800000000000000
+      internalID: 3509463934240665396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_18"
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8299676b13e3e2c20800000000000000
+      internalID: 3183550369833064744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_19"
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 17
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e00fe57d15f0f5cf0800000000000000
+      internalID: -261473409184108530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_20"
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 15
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64802ddccec405e50800000000000000
+      internalID: 6796016417651165254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_21"
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2c48bd34c1c7e00800000000000000
+      internalID: 1043740291414409955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_22"
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 7
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accfae6a638943cd0800000000000000
+      internalID: -2579269326080377654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Ambul\xE2ncia RTW em Pixel Art-3_23"
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 13
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492d7ccaea2eef190800000000000000
+      internalID: -7926649054274530668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Ambul\xE2ncia RTW em Pixel Art-3_0": -206034387423473196
+      "Ambul\xE2ncia RTW em Pixel Art-3_1": 5940077972108613351
+      "Ambul\xE2ncia RTW em Pixel Art-3_10": -3336791926697081156
+      "Ambul\xE2ncia RTW em Pixel Art-3_11": 5638790113663021846
+      "Ambul\xE2ncia RTW em Pixel Art-3_12": -9154531894174105187
+      "Ambul\xE2ncia RTW em Pixel Art-3_13": 5844345861277124709
+      "Ambul\xE2ncia RTW em Pixel Art-3_14": 8746287717267899311
+      "Ambul\xE2ncia RTW em Pixel Art-3_15": 8500901341297659864
+      "Ambul\xE2ncia RTW em Pixel Art-3_16": 5364278313154621716
+      "Ambul\xE2ncia RTW em Pixel Art-3_17": 3509463934240665396
+      "Ambul\xE2ncia RTW em Pixel Art-3_18": 3183550369833064744
+      "Ambul\xE2ncia RTW em Pixel Art-3_19": -261473409184108530
+      "Ambul\xE2ncia RTW em Pixel Art-3_2": -3573684099286857989
+      "Ambul\xE2ncia RTW em Pixel Art-3_20": 6796016417651165254
+      "Ambul\xE2ncia RTW em Pixel Art-3_21": 1043740291414409955
+      "Ambul\xE2ncia RTW em Pixel Art-3_22": -2579269326080377654
+      "Ambul\xE2ncia RTW em Pixel Art-3_23": -7926649054274530668
+      "Ambul\xE2ncia RTW em Pixel Art-3_3": -4969476805993226140
+      "Ambul\xE2ncia RTW em Pixel Art-3_4": 1273009140008075711
+      "Ambul\xE2ncia RTW em Pixel Art-3_5": -3478199029208170189
+      "Ambul\xE2ncia RTW em Pixel Art-3_6": 3852321481731938208
+      "Ambul\xE2ncia RTW em Pixel Art-3_7": 1317950345108338533
+      "Ambul\xE2ncia RTW em Pixel Art-3_8": 5694732194547509185
+      "Ambul\xE2ncia RTW em Pixel Art-3_9": -6958168661838261439
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

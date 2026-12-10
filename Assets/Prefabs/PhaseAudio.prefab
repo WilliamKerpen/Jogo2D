@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 400000}
+  - component: {fileID: 11400000}
+  m_Layer: 0
+  m_Name: PhaseAudio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &400000
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ee90c8afe7f4934a2b62833ae5ff734, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PhaseAudio
+  music: {fileID: 8300000, guid: bf5a3e4226e246fd958d49c0b01431df, type: 3}
+  ambience: {fileID: 8300000, guid: 1759056697054bad88f77a7cb5bbc535, type: 3}
+  punch: {fileID: 8300000, guid: 1b71c947336d48818b46f00d29fab360, type: 3}
+  crowbar: {fileID: 8300000, guid: 463b63f2ec0047bab03a8612f4ed6e7b, type: 3}
+  pistol: {fileID: 8300000, guid: ae5c57d1024a49e3b61b0885fcb7915f, type: 3}
+  playerDamage: {fileID: 8300000, guid: df54951c7cff48fd95b3c77e11ad0a10, type: 3}
+  zombieVoice: {fileID: 8300000, guid: b5b85149748643cab6018e1160c233d2, type: 3}
+  zombieDeath: {fileID: 8300000, guid: c5ea1491964944898d88edddf92ec656, type: 3}

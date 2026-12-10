@@ -19,43 +19,47 @@ public sealed class CutsceneManage : MonoBehaviour
     [SerializeField] private AudioClip horrorTheme;
     [SerializeField] private string nextScene = "Fase1";
 
+    private bool continueRequested;
+
     private IEnumerator Start()
     {
+        Cursor.visible = true;
+        var canvas = illustration.GetComponentInParent<Canvas>().rootCanvas;
+        if (!canvas.TryGetComponent<GraphicRaycaster>(out _))
+            canvas.gameObject.AddComponent<GraphicRaycaster>();
+
+        var font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        SceneCard.AddContinueButton((RectTransform)canvas.transform, font, () => continueRequested = true);
         var audioSource = GetComponent<AudioSource>();
 
         audioSource.PlayOneShot(office, 0.60f);
-        yield return new WaitForSecondsRealtime(1.7f);
-
         audioSource.PlayOneShot(phone, 0.85f);
-        yield return new WaitForSecondsRealtime(0.9f);
-
         Show(message);
-        yield return new WaitForSecondsRealtime(10f);
+        yield return WaitForContinue();
 
-        illustration.enabled = false;
         audioSource.Stop();
         audioSource.PlayOneShot(sirens, 0.55f);
         audioSource.PlayOneShot(screams, 0.60f);
         audioSource.PlayOneShot(horrorTheme, 0.30f);
-        yield return new WaitForSecondsRealtime(0.3f);
-
         Show(listening);
-        yield return new WaitForSecondsRealtime(6f);
+        yield return WaitForContinue();
 
         audioSource.PlayOneShot(windowOpening, 0.85f);
-        yield return new WaitForSecondsRealtime(1.1f);
-
         Show(scare);
-        yield return new WaitForSecondsRealtime(3.6f);
+        yield return WaitForContinue();
 
         illustration.enabled = false;
         audioSource.Stop();
-        yield return new WaitForSecondsRealtime(0.4f);
-
         objective.enabled = true;
-        yield return new WaitForSecondsRealtime(5f);
+        yield return WaitForContinue();
 
         SceneManager.LoadScene(nextScene);
+    }
+
+    private IEnumerator WaitForContinue()
+    {
+        continueRequested = false;
+        yield return new WaitUntil(() => continueRequested);
     }
 
     private void Show(Sprite sprite)

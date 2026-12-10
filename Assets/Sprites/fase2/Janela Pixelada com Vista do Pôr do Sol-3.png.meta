@@ -1,0 +1,990 @@
+fileFormatVersion: 2
+guid: 0e8a15a4257cfe64dba33380f6f3ae5c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7050999252852416575
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_0"
+  - first:
+      213: 7792089549187661140
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_1"
+  - first:
+      213: -8670999460462502785
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_2"
+  - first:
+      213: -3575673552587434956
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_3"
+  - first:
+      213: -9133547674826824184
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_4"
+  - first:
+      213: -2221887353865001639
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_5"
+  - first:
+      213: -3240254758422929830
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_6"
+  - first:
+      213: -3875649701049311624
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_7"
+  - first:
+      213: 7065156175339379596
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_8"
+  - first:
+      213: 6607450837122245891
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_9"
+  - first:
+      213: -2762977245013717569
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_10"
+  - first:
+      213: 1116369748466957357
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_11"
+  - first:
+      213: 6887966765378444288
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_12"
+  - first:
+      213: -3972972406097581740
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_13"
+  - first:
+      213: -5193593616971772967
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_14"
+  - first:
+      213: 6264847428431545999
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_15"
+  - first:
+      213: 5722040409409766333
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_16"
+  - first:
+      213: 4969356144636502670
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_17"
+  - first:
+      213: 6361990787126955673
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_18"
+  - first:
+      213: -8468747404242875929
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_19"
+  - first:
+      213: -7898492404138054333
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_20"
+  - first:
+      213: 2287217765177156259
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_21"
+  - first:
+      213: 8209385352886896658
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_22"
+  - first:
+      213: -2380308494529668196
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_23"
+  - first:
+      213: -5560326660774255113
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_24"
+  - first:
+      213: 427958321609421247
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_25"
+  - first:
+      213: -2413334221038271478
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_26"
+  - first:
+      213: 5976794815411876837
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_27"
+  - first:
+      213: 939772277815345500
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_28"
+  - first:
+      213: -8810941575293951859
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_29"
+  - first:
+      213: 1520944871700312727
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_30"
+  - first:
+      213: 5565930090073148863
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_31"
+  - first:
+      213: 3687198394112171122
+    second: "Janela Pixelada com Vista do P\xF4r do Sol-3_32"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 45
+        width: 1505
+        height: 972
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3020d1767e2ad160800000000000000
+      internalID: 7050999252852416575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_1"
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 961
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d3d552920132c60800000000000000
+      internalID: 7792089549187661140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_2"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 899
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c578f7eeb6aa780800000000000000
+      internalID: -8670999460462502785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_3"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 802
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 434544149d7a06ec0800000000000000
+      internalID: -3575673552587434956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_4"
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 741
+        width: 13
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8062ad608ce1f3180800000000000000
+      internalID: -9133547674826824184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_5"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 469
+        width: 17
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 955a1f549354a21e0800000000000000
+      internalID: -2221887353865001639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_6"
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 447
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5e9e6ef67d4803d0800000000000000
+      internalID: -3240254758422929830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_7"
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 311
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e5b17812de63ac0800000000000000
+      internalID: -3875649701049311624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_8"
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 285
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bd2c1db1a7c0260800000000000000
+      internalID: 7065156175339379596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_9"
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 279
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3056781578162bb50800000000000000
+      internalID: 6607450837122245891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_10"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd4874a5dee7a9d0800000000000000
+      internalID: -2762977245013717569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_11"
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 271
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c7d571f542e7f00800000000000000
+      internalID: 1116369748466957357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_12"
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 127
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c14137749f69f50800000000000000
+      internalID: 6887966765378444288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_13"
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 103
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459ef1875aa2dd8c0800000000000000
+      internalID: -3972972406097581740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_14"
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 95
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db49a84f16ace7b0800000000000000
+      internalID: -5193593616971772967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_15"
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 96
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f868ea72b8531f650800000000000000
+      internalID: 6264847428431545999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_16"
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 95
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3cc498f65c86f40800000000000000
+      internalID: 5722040409409766333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_17"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 79
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82a673b513b6f440800000000000000
+      internalID: 4969356144636502670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_18"
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 63
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e8203e9e45a4850800000000000000
+      internalID: 6361990787126955673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_19"
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 79
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9879dea17f87a80800000000000000
+      internalID: -8468747404242875929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_20"
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 79
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dea36a10be26290800000000000000
+      internalID: -7898492404138054333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_21"
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 55
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2e8517074ddbf10800000000000000
+      internalID: 2287217765177156259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_22"
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2184e17bb789de170800000000000000
+      internalID: 8209385352886896658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_23"
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 50
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bd6bf190277fed0800000000000000
+      internalID: -2380308494529668196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_24"
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 61
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f5aa65ac50c5d2b0800000000000000
+      internalID: -5560326660774255113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_25"
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1b33a73d960f500800000000000000
+      internalID: 427958321609421247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_26"
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 49
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0448b6ff4d128ed0800000000000000
+      internalID: -2413334221038271478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_27"
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 49
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e3750cd737d1f250800000000000000
+      internalID: 5976794815411876837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_28"
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 47
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5181f458edba0d00800000000000000
+      internalID: 939772277815345500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_29"
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 49
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8022e3d15f39b580800000000000000
+      internalID: -8810941575293951859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_30"
+      rect:
+        serializedVersion: 2
+        x: 1230
+        y: 47
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79236a07d4b7b1510800000000000000
+      internalID: 1520944871700312727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_31"
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 51
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbdc7776de72e3d40800000000000000
+      internalID: 5565930090073148863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Janela Pixelada com Vista do P\xF4r do Sol-3_32"
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 47
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c5271676f8b2330800000000000000
+      internalID: 3687198394112171122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_0": 7050999252852416575
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_1": 7792089549187661140
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_10": -2762977245013717569
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_11": 1116369748466957357
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_12": 6887966765378444288
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_13": -3972972406097581740
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_14": -5193593616971772967
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_15": 6264847428431545999
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_16": 5722040409409766333
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_17": 4969356144636502670
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_18": 6361990787126955673
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_19": -8468747404242875929
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_2": -8670999460462502785
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_20": -7898492404138054333
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_21": 2287217765177156259
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_22": 8209385352886896658
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_23": -2380308494529668196
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_24": -5560326660774255113
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_25": 427958321609421247
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_26": -2413334221038271478
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_27": 5976794815411876837
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_28": 939772277815345500
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_29": -8810941575293951859
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_3": -3575673552587434956
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_30": 1520944871700312727
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_31": 5565930090073148863
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_32": 3687198394112171122
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_4": -9133547674826824184
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_5": -2221887353865001639
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_6": -3240254758422929830
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_7": -3875649701049311624
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_8": 7065156175339379596
+      "Janela Pixelada com Vista do P\xF4r do Sol-3_9": 6607450837122245891
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

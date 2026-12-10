@@ -1,5 +1,6 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public sealed class ZombieSpawner : MonoBehaviour
 {
@@ -7,6 +8,7 @@ public sealed class ZombieSpawner : MonoBehaviour
     private struct ZombieAppearance
     {
         public Sprite idle;
+        public Sprite corpse;
         public Sprite[] walk;
     }
 
@@ -14,7 +16,12 @@ public sealed class ZombieSpawner : MonoBehaviour
     private struct Drop
     {
         public Sprite sprite;
-        public int healing;
+        public ItemType type;
+        public int effect;
+        [Min(0.5f)] public float weight;
+        [Min(1)] public int frequency;
+
+        public bool IsWeapon => type == ItemType.Crowbar || type == ItemType.Pistol;
     }
 
     [SerializeField] private Player player;
@@ -25,14 +32,52 @@ public sealed class ZombieSpawner : MonoBehaviour
     [SerializeField] private Drop[] drops;
     [SerializeField, Range(0f, 1f)] private float dropChance = 0.55f;
     [SerializeField, Min(1)] private int maxZombies = 7;
+    [SerializeField, Min(1)] private int startingZombieLimit = 1;
+    [SerializeField, Min(0.1f)] private float streetSpawnIntervalMultiplier = 1f;
+    [SerializeField] private bool restorePlayerTransfer;
+    [SerializeField] private bool streetProgressesLeft;
+    [SerializeField] private Shader outlineShader;
+    [SerializeField] private PhaseEntry phaseEntry;
+    [SerializeField] private GroundPath groundPath;
+    [SerializeField] private float[] encounterPositions;
+    [SerializeField, Min(0f)] private float pathRespawnInterval;
+    [SerializeField] private Collider2D pathSpawnBarrier;
+
+    private const float CorpseWidth = 3f;
+    private const int WeaponDropInterval = 3;
 
     private readonly List<Zombie> alive = new List<Zombie>();
-    private float nextSpawn;
+    private bool previousKillDroppedNothing;
+    private int killsSinceWeapon;
+    private ItemType? lastDroppedType;
+    private float lastSpawn;
+    private float spawnDelayFactor = 1f;
+    private bool hasSpawned;
+    private float startX;
+    private float furthestStreetProgress;
+    private Material outlineMaterial;
     private float cameraHeight;
     private Bounds sceneryBounds;
+    private int nextEncounter;
+    private float nextPathRespawn;
 
     private void Start()
     {
+        if (outlineShader != null)
+            outlineMaterial = new Material(outlineShader);
+
+        if (groundPath != null)
+        {
+            player = phaseEntry.Player;
+            player.EnableSurvival();
+            nextEncounter = player.RestoredCheckpoint?.NextEncounter ?? 0;
+            nextPathRespawn = Time.time + pathRespawnInterval;
+            return;
+        }
+
+        if (restorePlayerTransfer)
+            player.RestoreTransfer();
+        player.EnableSurvival();
         cameraHeight = worldCamera.orthographicSize;
         sceneryBounds = backgrounds[0].bounds;
         foreach (var background in backgrounds)
@@ -44,23 +89,128 @@ public sealed class ZombieSpawner : MonoBehaviour
         player.SetMovementBounds(road);
         FollowPlayer();
 
-        SpawnZombie();
-        SpawnZombie();
-        nextSpawn = Time.time + 4f;
+        startX = player.transform.position.x;
+        if (player.RestoredCheckpoint != null)
+        {
+            startX = player.RestoredCheckpoint.StreetStartX;
+            furthestStreetProgress = player.RestoredCheckpoint.StreetProgress;
+        }
+        lastSpawn = Time.time;
     }
 
     private void Update()
     {
-        if (!player.IsAlive || alive.Count >= maxZombies || Time.time < nextSpawn)
+        if (Time.timeScale == 0f || !player.IsAlive)
             return;
 
-        SpawnZombie();
-        nextSpawn = Time.time + Random.Range(3f, 5f);
+        if (groundPath != null)
+        {
+            if (alive.Count >= maxZombies)
+                return;
+
+            SpawnEncounter();
+            if (pathRespawnInterval > 0f && alive.Count < maxZombies && Time.time >= nextPathRespawn)
+                RespawnOnPath();
+            return;
+        }
+
+        float destinationX = streetProgressesLeft ? road.xMin : road.xMax;
+        float currentProgress = Mathf.InverseLerp(startX, destinationX, player.transform.position.x);
+        furthestStreetProgress = Mathf.Max(furthestStreetProgress, currentProgress);
+        float progress = furthestStreetProgress;
+        int startingLimit = Mathf.Min(startingZombieLimit, maxZombies);
+        int activeLimit = Mathf.RoundToInt(Mathf.Lerp(startingLimit, maxZombies, progress));
+        float delay = (hasSpawned ? Mathf.Lerp(14f, 3.5f, progress) : 4f)
+            * spawnDelayFactor * streetSpawnIntervalMultiplier;
+        if (alive.Count >= activeLimit || Time.time < lastSpawn + delay)
+            return;
+
+        if (SpawnZombie())
+        {
+            hasSpawned = true;
+            lastSpawn = Time.time;
+            spawnDelayFactor = Random.Range(0.85f, 1.15f);
+        }
+    }
+
+    internal Sprite ItemIcon(ItemType type)
+    {
+        foreach (var drop in drops)
+        {
+            if (drop.type == type)
+                return drop.sprite;
+        }
+
+        return null;
+    }
+
+    internal void SaveProgress(GameSave.Checkpoint checkpoint)
+    {
+        checkpoint.NextEncounter = nextEncounter;
+        checkpoint.StreetStartX = startX;
+        checkpoint.StreetProgress = furthestStreetProgress;
+    }
+
+    private void OnDestroy()
+    {
+        if (outlineMaterial != null)
+            Destroy(outlineMaterial);
     }
 
     private void LateUpdate()
     {
-        FollowPlayer();
+        if (groundPath == null)
+            FollowPlayer();
+    }
+
+    private void SpawnEncounter()
+    {
+        if (nextEncounter >= encounterPositions.Length)
+            return;
+
+        float x = encounterPositions[nextEncounter];
+        if (x > PathSpawnEndX)
+        {
+            nextEncounter++;
+            return;
+        }
+
+        var position = groundPath.CenterAt(x);
+        var viewport = worldCamera.WorldToViewportPoint(position);
+        if (viewport.x < 0f || viewport.x > 0.96f || viewport.y < 0f || viewport.y > 0.95f)
+            return;
+
+        CreateZombie(position);
+        nextEncounter++;
+    }
+
+    private void RespawnOnPath()
+    {
+        float right = worldCamera.ViewportToWorldPoint(new Vector3(1.15f, 0.5f, 0f)).x;
+        float left = worldCamera.ViewportToWorldPoint(new Vector3(-0.15f, 0.5f, 0f)).x;
+        float endX = PathSpawnEndX;
+        if ((right <= endX && TryRespawnAt(right))
+            || (left >= groundPath.StartX && left <= endX && TryRespawnAt(left)))
+        {
+            nextPathRespawn = Time.time + pathRespawnInterval;
+            return;
+        }
+
+        nextPathRespawn = Time.time + 1f;
+    }
+
+    private float PathSpawnEndX => pathSpawnBarrier == null
+        ? groundPath.EndX
+        : Mathf.Min(groundPath.EndX, pathSpawnBarrier.bounds.min.x - 1f);
+
+    private bool TryRespawnAt(float x)
+    {
+        var position = groundPath.CenterAt(x);
+        if (alive.Exists(zombie => ((Vector2)zombie.transform.position - position).sqrMagnitude < 4f))
+            return false;
+
+        CreateZombie(position);
+        return true;
     }
 
     private void FollowPlayer()
@@ -72,7 +222,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         worldCamera.transform.position = new Vector3(x, position.y, position.z);
     }
 
-    public void SpawnZombie()
+    private bool SpawnZombie()
     {
         var left = worldCamera.ViewportToWorldPoint(new Vector3(0.03f, 0.5f, 0f)).x;
         var right = worldCamera.ViewportToWorldPoint(new Vector3(0.97f, 0.5f, 0f)).x;
@@ -87,34 +237,97 @@ public sealed class ZombieSpawner : MonoBehaviour
                 || alive.Exists(zombie => ((Vector2)zombie.transform.position - position).sqrMagnitude < 1f))
                 continue;
 
-            var appearance = zombies[Random.Range(0, zombies.Length)];
-            var instance = new GameObject("Zombie");
-            instance.transform.position = position;
-            SetVisual(instance.AddComponent<SpriteRenderer>());
-            var enemy = instance.AddComponent<Zombie>();
-            enemy.Initialize(player, appearance.idle, appearance.walk, Random.Range(1.55f, 2.25f));
-            enemy.Defeated += OnZombieDefeated;
-            alive.Add(enemy);
-            return;
+            CreateZombie(position);
+            return true;
         }
+
+        return false;
+    }
+
+    private void CreateZombie(Vector2 position)
+    {
+        var appearance = zombies[Random.Range(0, zombies.Length)];
+        var instance = new GameObject("Zombie");
+        instance.transform.position = position;
+        SetVisual(instance.AddComponent<SpriteRenderer>());
+        var enemy = instance.AddComponent<Zombie>();
+        enemy.Initialize(player, appearance.idle, appearance.walk, appearance.corpse,
+            Random.Range(1.55f, 2.25f), outlineMaterial, groundPath);
+        enemy.Defeated += OnZombieDefeated;
+        alive.Add(enemy);
     }
 
     private void OnZombieDefeated(Zombie zombie)
     {
         alive.Remove(zombie);
-        if (Random.value >= dropChance)
+        Vector3 deathPosition = zombie.transform.position;
+        LeaveCorpse(zombie, deathPosition);
+        killsSinceWeapon++;
+        bool weaponDue = killsSinceWeapon >= WeaponDropInterval;
+        if (!weaponDue && !previousKillDroppedNothing && Random.value >= dropChance)
+        {
+            previousKillDroppedNothing = true;
+            return;
+        }
+
+        bool skipFood = lastDroppedType == ItemType.Food;
+        if (!TryDropItem(deathPosition, weaponDue, skipFood))
+            previousKillDroppedNothing = !TryDropItem(deathPosition, false, false);
+    }
+
+    private bool TryDropItem(Vector2 position, bool weaponsOnly, bool skipFood)
+    {
+        int total = 0;
+        foreach (var drop in drops)
+            if (CanDrop(drop, weaponsOnly, skipFood))
+                total += drop.frequency;
+
+        if (total <= 0)
+            return false;
+
+        int roll = Random.Range(0, total);
+        foreach (var drop in drops)
+        {
+            if (!CanDrop(drop, weaponsOnly, skipFood))
+                continue;
+
+            roll -= drop.frequency;
+            if (roll >= 0)
+                continue;
+
+            var item = new SurvivalItem(drop.type, drop.sprite, drop.effect, drop.weight);
+            ItemPickup.Spawn(item, position, backgrounds[0].sharedMaterial,
+                backgrounds[0].sortingLayerID);
+            previousKillDroppedNothing = false;
+            lastDroppedType = drop.type;
+            if (drop.IsWeapon)
+                killsSinceWeapon = 0;
+            return true;
+        }
+
+        return false;
+    }
+
+    private static bool CanDrop(Drop drop, bool weaponsOnly, bool skipFood) =>
+        drop.sprite != null && drop.frequency > 0 && (!weaponsOnly || drop.IsWeapon)
+        && (!skipFood || drop.type != ItemType.Food);
+
+    private void LeaveCorpse(Zombie zombie, Vector3 deathPosition)
+    {
+        var corpse = zombie.CorpseSprite;
+        if (corpse == null)
             return;
 
-        var drop = drops[Random.Range(0, drops.Length)];
-        var instance = new GameObject(drop.sprite.name);
-        instance.transform.position = zombie.transform.position;
-        var visual = instance.AddComponent<SpriteRenderer>();
-        visual.sprite = drop.sprite;
+        var body = new GameObject("Zumbi ca?do");
+        SceneManager.MoveGameObjectToScene(body, gameObject.scene);
+        body.transform.position = deathPosition;
+        body.transform.localScale = Vector3.one * (CorpseWidth / corpse.bounds.size.x);
+
+        var visual = body.AddComponent<SpriteRenderer>();
         SetVisual(visual);
-        var size = drop.sprite.bounds.size;
-        instance.transform.localScale = Vector3.one * (0.65f / Mathf.Max(size.x, size.y));
-        var pickup = instance.AddComponent<HealthPickup>();
-        pickup.Initialize(drop.healing, instance.transform.localScale.x);
+        visual.sprite = corpse;
+        visual.flipX = zombie.FacingLeft;
+        visual.sortingOrder = groundPath == null ? 0 : 1;
     }
 
     private void SetVisual(SpriteRenderer visual)

@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: 9760d1c677c35934a8d3b2dc56ac8408
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8057591727683693002
+    second: Porta Marrom Desgastada em Pixel Art-2_0
+  - first:
+      213: 6006918124672575802
+    second: Porta Marrom Desgastada em Pixel Art-2_1
+  - first:
+      213: 3810205795498366973
+    second: Porta Marrom Desgastada em Pixel Art-2_2
+  - first:
+      213: -2466189254192832415
+    second: Porta Marrom Desgastada em Pixel Art-2_3
+  - first:
+      213: -6337124564776888591
+    second: Porta Marrom Desgastada em Pixel Art-2_4
+  - first:
+      213: -1478165911255818576
+    second: Porta Marrom Desgastada em Pixel Art-2_5
+  - first:
+      213: 1619136952262723449
+    second: Porta Marrom Desgastada em Pixel Art-2_6
+  - first:
+      213: -6018096791512392592
+    second: Porta Marrom Desgastada em Pixel Art-2_7
+  - first:
+      213: 7933637431260159526
+    second: Porta Marrom Desgastada em Pixel Art-2_8
+  - first:
+      213: 4873818761928698819
+    second: Porta Marrom Desgastada em Pixel Art-2_9
+  - first:
+      213: -5435763050354190809
+    second: Porta Marrom Desgastada em Pixel Art-2_10
+  - first:
+      213: 5960385746452724483
+    second: Porta Marrom Desgastada em Pixel Art-2_11
+  - first:
+      213: 263203356226105074
+    second: Porta Marrom Desgastada em Pixel Art-2_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1005
+        height: 1514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636994eb30fad2090800000000000000
+      internalID: -8057591727683693002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_1
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1508
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39e6f7553cdc5350800000000000000
+      internalID: 6006918124672575802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_2
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 791
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df790d1dbf190e430800000000000000
+      internalID: 3810205795498366973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_3
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 661
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16063f290f556cdd0800000000000000
+      internalID: -2466189254192832415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_4
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 578
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f6521ba8c20e08a0800000000000000
+      internalID: -6337124564776888591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_5
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 410
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be51847fef7c7be0800000000000000
+      internalID: -1478165911255818576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_6
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 390
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9770452ca74587610800000000000000
+      internalID: 1619136952262723449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_7
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 374
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c5cf57adc6b7ca0800000000000000
+      internalID: -6018096791512392592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_8
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 361
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e1103a531f91e60800000000000000
+      internalID: 7933637431260159526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_9
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 279
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbe464675843a340800000000000000
+      internalID: 4873818761928698819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_10
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 97
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726d17c3e4a4094b0800000000000000
+      internalID: -5435763050354190809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_11
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 35
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bbd95c14b87b250800000000000000
+      internalID: 5960385746452724483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Porta Marrom Desgastada em Pixel Art-2_12
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 15
+        width: 38
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fe2c87de0617a300800000000000000
+      internalID: 263203356226105074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Porta Marrom Desgastada em Pixel Art-2_0: -8057591727683693002
+      Porta Marrom Desgastada em Pixel Art-2_1: 6006918124672575802
+      Porta Marrom Desgastada em Pixel Art-2_10: -5435763050354190809
+      Porta Marrom Desgastada em Pixel Art-2_11: 5960385746452724483
+      Porta Marrom Desgastada em Pixel Art-2_12: 263203356226105074
+      Porta Marrom Desgastada em Pixel Art-2_2: 3810205795498366973
+      Porta Marrom Desgastada em Pixel Art-2_3: -2466189254192832415
+      Porta Marrom Desgastada em Pixel Art-2_4: -6337124564776888591
+      Porta Marrom Desgastada em Pixel Art-2_5: -1478165911255818576
+      Porta Marrom Desgastada em Pixel Art-2_6: 1619136952262723449
+      Porta Marrom Desgastada em Pixel Art-2_7: -6018096791512392592
+      Porta Marrom Desgastada em Pixel Art-2_8: 7933637431260159526
+      Porta Marrom Desgastada em Pixel Art-2_9: 4873818761928698819
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

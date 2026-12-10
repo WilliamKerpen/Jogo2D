@@ -1,0 +1,1042 @@
+fileFormatVersion: 2
+guid: d8eb6210e0a79024f85548544c77c6b5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5483821880295789187
+    second: Planta Verde em Vaso de Terracota-1_0
+  - first:
+      213: -1508970353192709786
+    second: Planta Verde em Vaso de Terracota-1_1
+  - first:
+      213: -1874350411891185181
+    second: Planta Verde em Vaso de Terracota-1_2
+  - first:
+      213: 2953293821749686268
+    second: Planta Verde em Vaso de Terracota-1_3
+  - first:
+      213: 2538526863999467704
+    second: Planta Verde em Vaso de Terracota-1_4
+  - first:
+      213: -3877862325631995042
+    second: Planta Verde em Vaso de Terracota-1_5
+  - first:
+      213: -8701809528027947747
+    second: Planta Verde em Vaso de Terracota-1_6
+  - first:
+      213: 130802387552241615
+    second: Planta Verde em Vaso de Terracota-1_7
+  - first:
+      213: -2731118355689204580
+    second: Planta Verde em Vaso de Terracota-1_8
+  - first:
+      213: -2966261083717488523
+    second: Planta Verde em Vaso de Terracota-1_9
+  - first:
+      213: -4202945887701920018
+    second: Planta Verde em Vaso de Terracota-1_10
+  - first:
+      213: 4888482384167920756
+    second: Planta Verde em Vaso de Terracota-1_11
+  - first:
+      213: 8845944156982672586
+    second: Planta Verde em Vaso de Terracota-1_12
+  - first:
+      213: -7934638471265546699
+    second: Planta Verde em Vaso de Terracota-1_13
+  - first:
+      213: 1271735782923601602
+    second: Planta Verde em Vaso de Terracota-1_14
+  - first:
+      213: -3798263022486275932
+    second: Planta Verde em Vaso de Terracota-1_15
+  - first:
+      213: -3916235393985672010
+    second: Planta Verde em Vaso de Terracota-1_16
+  - first:
+      213: -1835993285396002604
+    second: Planta Verde em Vaso de Terracota-1_17
+  - first:
+      213: -710307528026896168
+    second: Planta Verde em Vaso de Terracota-1_18
+  - first:
+      213: 5480749389407453483
+    second: Planta Verde em Vaso de Terracota-1_19
+  - first:
+      213: -7446528857382596748
+    second: Planta Verde em Vaso de Terracota-1_20
+  - first:
+      213: -2110625682835519815
+    second: Planta Verde em Vaso de Terracota-1_21
+  - first:
+      213: -3137801707818826205
+    second: Planta Verde em Vaso de Terracota-1_22
+  - first:
+      213: 1795810677996651632
+    second: Planta Verde em Vaso de Terracota-1_23
+  - first:
+      213: -3387150602341156397
+    second: Planta Verde em Vaso de Terracota-1_24
+  - first:
+      213: -3653699381167676005
+    second: Planta Verde em Vaso de Terracota-1_25
+  - first:
+      213: 4078844397545123845
+    second: Planta Verde em Vaso de Terracota-1_26
+  - first:
+      213: -8435491510230720194
+    second: Planta Verde em Vaso de Terracota-1_27
+  - first:
+      213: -131758052677899665
+    second: Planta Verde em Vaso de Terracota-1_28
+  - first:
+      213: 4217862459524278249
+    second: Planta Verde em Vaso de Terracota-1_29
+  - first:
+      213: 2999319491496916812
+    second: Planta Verde em Vaso de Terracota-1_30
+  - first:
+      213: -7171164820277039321
+    second: Planta Verde em Vaso de Terracota-1_31
+  - first:
+      213: -2470034691817493012
+    second: Planta Verde em Vaso de Terracota-1_32
+  - first:
+      213: 1817970345249666241
+    second: Planta Verde em Vaso de Terracota-1_33
+  - first:
+      213: -227260742686160483
+    second: Planta Verde em Vaso de Terracota-1_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_0
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 0
+        width: 999
+        height: 1151
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3829b8212f27a1c40800000000000000
+      internalID: 5483821880295789187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_1
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1132
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6615a59657f0f0be0800000000000000
+      internalID: -1508970353192709786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_2
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1116
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e96e9a2b38fcf5e0800000000000000
+      internalID: -1874350411891185181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_3
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1108
+        width: 83
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cffeeba65153cf820800000000000000
+      internalID: 2953293821749686268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_4
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 1067
+        width: 207
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0897dabb8aa3320800000000000000
+      internalID: 2538526863999467704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_5
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1104
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53b5d8b2c01f2ac0800000000000000
+      internalID: -3877862325631995042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_6
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 1103
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1dd8c2a656fc3780800000000000000
+      internalID: -8701809528027947747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_7
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1089
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc703d51414b0d100800000000000000
+      internalID: 130802387552241615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_8
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 936
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c949899535e191ad0800000000000000
+      internalID: -2731118355689204580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_9
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 923
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57034f1a249b5d6d0800000000000000
+      internalID: -2966261083717488523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_10
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 807
+        width: 59
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee69659bbf22ca5c0800000000000000
+      internalID: -4202945887701920018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_11
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 862
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474651ff3d067d340800000000000000
+      internalID: 4888482384167920756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_12
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 871
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accf4ebc75b13ca70800000000000000
+      internalID: 8845944156982672586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_13
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 773
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53e8113995082e190800000000000000
+      internalID: -7934638471265546699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_14
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 815
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c68055e4fc16a110800000000000000
+      internalID: 1271735782923601602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_15
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 843
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a83435b7ebd94bc0800000000000000
+      internalID: -3798263022486275932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_16
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 831
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc0ca488acb6a9c0800000000000000
+      internalID: -3916235393985672010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_17
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 848
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d808fd95dd3586e0800000000000000
+      internalID: -1835993285396002604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_18
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 738
+        width: 213
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8cbae011b7426f0800000000000000
+      internalID: -710307528026896168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_19
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 708
+        width: 51
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21029a08888f0c40800000000000000
+      internalID: 5480749389407453483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_20
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 686
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fc306257d98a890800000000000000
+      internalID: -7446528857382596748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_21
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 686
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6c5c0cf1d85b2e0800000000000000
+      internalID: -2110625682835519815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_22
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 662
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32648d5b8f94474d0800000000000000
+      internalID: -3137801707818826205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_23
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 686
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07408d90c400ce810800000000000000
+      internalID: 1795810677996651632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_24
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 637
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d974ba197c6ef0d0800000000000000
+      internalID: -3387150602341156397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_25
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 607
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95af6d55c37b4dc0800000000000000
+      internalID: -3653699381167676005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_26
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 567
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500f4c17e57fa9830800000000000000
+      internalID: 4078844397545123845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_27
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 568
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31efd22a2d1fea80800000000000000
+      internalID: -8435491510230720194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_28
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 613
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a26d9cfb6eb2ef0800000000000000
+      internalID: -131758052677899665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_29
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 572
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7666b4f8bd88a30800000000000000
+      internalID: 4217862459524278249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_30
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 615
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47349abf29bf9920800000000000000
+      internalID: 2999319491496916812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_31
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 572
+        width: 41
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72feb952797ea7c90800000000000000
+      internalID: -7171164820277039321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_32
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 513
+        width: 31
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceda35bd88ca8bdd0800000000000000
+      internalID: -2470034691817493012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_33
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 467
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4fcc0a56aba3910800000000000000
+      internalID: 1817970345249666241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Planta Verde em Vaso de Terracota-1_34
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 148
+        width: 233
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99ccc00f8b98dcf0800000000000000
+      internalID: -227260742686160483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Planta Verde em Vaso de Terracota-1_0: 5483821880295789187
+      Planta Verde em Vaso de Terracota-1_1: -1508970353192709786
+      Planta Verde em Vaso de Terracota-1_10: -4202945887701920018
+      Planta Verde em Vaso de Terracota-1_11: 4888482384167920756
+      Planta Verde em Vaso de Terracota-1_12: 8845944156982672586
+      Planta Verde em Vaso de Terracota-1_13: -7934638471265546699
+      Planta Verde em Vaso de Terracota-1_14: 1271735782923601602
+      Planta Verde em Vaso de Terracota-1_15: -3798263022486275932
+      Planta Verde em Vaso de Terracota-1_16: -3916235393985672010
+      Planta Verde em Vaso de Terracota-1_17: -1835993285396002604
+      Planta Verde em Vaso de Terracota-1_18: -710307528026896168
+      Planta Verde em Vaso de Terracota-1_19: 5480749389407453483
+      Planta Verde em Vaso de Terracota-1_2: -1874350411891185181
+      Planta Verde em Vaso de Terracota-1_20: -7446528857382596748
+      Planta Verde em Vaso de Terracota-1_21: -2110625682835519815
+      Planta Verde em Vaso de Terracota-1_22: -3137801707818826205
+      Planta Verde em Vaso de Terracota-1_23: 1795810677996651632
+      Planta Verde em Vaso de Terracota-1_24: -3387150602341156397
+      Planta Verde em Vaso de Terracota-1_25: -3653699381167676005
+      Planta Verde em Vaso de Terracota-1_26: 4078844397545123845
+      Planta Verde em Vaso de Terracota-1_27: -8435491510230720194
+      Planta Verde em Vaso de Terracota-1_28: -131758052677899665
+      Planta Verde em Vaso de Terracota-1_29: 4217862459524278249
+      Planta Verde em Vaso de Terracota-1_3: 2953293821749686268
+      Planta Verde em Vaso de Terracota-1_30: 2999319491496916812
+      Planta Verde em Vaso de Terracota-1_31: -7171164820277039321
+      Planta Verde em Vaso de Terracota-1_32: -2470034691817493012
+      Planta Verde em Vaso de Terracota-1_33: 1817970345249666241
+      Planta Verde em Vaso de Terracota-1_34: -227260742686160483
+      Planta Verde em Vaso de Terracota-1_4: 2538526863999467704
+      Planta Verde em Vaso de Terracota-1_5: -3877862325631995042
+      Planta Verde em Vaso de Terracota-1_6: -8701809528027947747
+      Planta Verde em Vaso de Terracota-1_7: 130802387552241615
+      Planta Verde em Vaso de Terracota-1_8: -2731118355689204580
+      Planta Verde em Vaso de Terracota-1_9: -2966261083717488523
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

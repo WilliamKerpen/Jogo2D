@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: de96dcf118266034689461a619084041
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 279962777686127428
+    second: Caixa de Suprimentos em Pixel Art_0
+  - first:
+      213: -8313406286031941090
+    second: Caixa de Suprimentos em Pixel Art_1
+  - first:
+      213: -8278740144317629397
+    second: Caixa de Suprimentos em Pixel Art_2
+  - first:
+      213: 6325303025085406909
+    second: Caixa de Suprimentos em Pixel Art_3
+  - first:
+      213: -1246054301175358490
+    second: Caixa de Suprimentos em Pixel Art_4
+  - first:
+      213: 7961610897021921953
+    second: Caixa de Suprimentos em Pixel Art_5
+  - first:
+      213: 6809086032486973413
+    second: Caixa de Suprimentos em Pixel Art_6
+  - first:
+      213: 3054075472992751650
+    second: Caixa de Suprimentos em Pixel Art_7
+  - first:
+      213: -1159508078002585927
+    second: Caixa de Suprimentos em Pixel Art_8
+  - first:
+      213: -5378756075003867747
+    second: Caixa de Suprimentos em Pixel Art_9
+  - first:
+      213: -7687010275814438033
+    second: Caixa de Suprimentos em Pixel Art_10
+  - first:
+      213: 2412863746459277083
+    second: Caixa de Suprimentos em Pixel Art_11
+  - first:
+      213: 6554940169365732421
+    second: Caixa de Suprimentos em Pixel Art_12
+  - first:
+      213: -2777458477261037972
+    second: Caixa de Suprimentos em Pixel Art_13
+  - first:
+      213: -3393245090153190223
+    second: Caixa de Suprimentos em Pixel Art_14
+  - first:
+      213: 7702738975174567587
+    second: Caixa de Suprimentos em Pixel Art_15
+  - first:
+      213: -5015713108207920919
+    second: Caixa de Suprimentos em Pixel Art_16
+  - first:
+      213: -8869388718214571834
+    second: Caixa de Suprimentos em Pixel Art_17
+  - first:
+      213: -9107759842261527632
+    second: Caixa de Suprimentos em Pixel Art_18
+  - first:
+      213: 2339061391184749415
+    second: Caixa de Suprimentos em Pixel Art_19
+  - first:
+      213: 4773354664825634913
+    second: Caixa de Suprimentos em Pixel Art_20
+  - first:
+      213: 8146569861116884554
+    second: Caixa de Suprimentos em Pixel Art_21
+  - first:
+      213: 261582406742776476
+    second: Caixa de Suprimentos em Pixel Art_22
+  - first:
+      213: 519361662882075612
+    second: Caixa de Suprimentos em Pixel Art_23
+  - first:
+      213: 2434305001969328504
+    second: Caixa de Suprimentos em Pixel Art_24
+  - first:
+      213: 2583677843298292760
+    second: Caixa de Suprimentos em Pixel Art_25
+  - first:
+      213: -5540598565974243547
+    second: Caixa de Suprimentos em Pixel Art_26
+  - first:
+      213: -8985264771047204649
+    second: Caixa de Suprimentos em Pixel Art_27
+  - first:
+      213: -5942960223767820154
+    second: Caixa de Suprimentos em Pixel Art_28
+  - first:
+      213: -8909457694993071465
+    second: Caixa de Suprimentos em Pixel Art_29
+  - first:
+      213: 8404743706806809513
+    second: Caixa de Suprimentos em Pixel Art_30
+  - first:
+      213: -4208268655688153166
+    second: Caixa de Suprimentos em Pixel Art_31
+  - first:
+      213: 7995690845501238220
+    second: Caixa de Suprimentos em Pixel Art_32
+  - first:
+      213: 1553865079364119954
+    second: Caixa de Suprimentos em Pixel Art_33
+  - first:
+      213: 603300777327178058
+    second: Caixa de Suprimentos em Pixel Art_34
+  - first:
+      213: -5632967312286288939
+    second: Caixa de Suprimentos em Pixel Art_35
+  - first:
+      213: -3160328389279295281
+    second: Caixa de Suprimentos em Pixel Art_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 1436
+        height: 1001
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443305ab9a0a2e300800000000000000
+      internalID: 279962777686127428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_1
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1012
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1211977709d0ac80800000000000000
+      internalID: -8313406286031941090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_2
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 991
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c7e2e83b10c1d80800000000000000
+      internalID: -8278740144317629397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_3
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 989
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe5be2a69df7c750800000000000000
+      internalID: 6325303025085406909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_4
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 993
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb5897073025bee0800000000000000
+      internalID: -1246054301175358490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_5
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 991
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aaeedcade25d7e60800000000000000
+      internalID: 7961610897021921953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_6
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 991
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5efb573ababbe7e50800000000000000
+      internalID: 6809086032486973413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_7
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 999
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22057f42671426a20800000000000000
+      internalID: 3054075472992751650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_8
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 967
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9beb570eb8998efe0800000000000000
+      internalID: -1159508078002585927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_9
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 956
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d8beff8d1da55b0800000000000000
+      internalID: -5378756075003867747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_10
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 983
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b8d45b1e0425590800000000000000
+      internalID: -7687010275814438033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_11
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 967
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b179f132bc63c7120800000000000000
+      internalID: 2412863746459277083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_12
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 969
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cbbfeba53d7fa50800000000000000
+      internalID: 6554940169365732421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_13
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 950
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e55740b3c7479d0800000000000000
+      internalID: -2777458477261037972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_14
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 926
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bca4959195c8e0d0800000000000000
+      internalID: -3393245090153190223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_15
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 925
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a626dc7940a5ea60800000000000000
+      internalID: 7702738975174567587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_16
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 915
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e81ff1a08b946ab0800000000000000
+      internalID: -5015713108207920919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_17
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 916
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c896fbe3f999e480800000000000000
+      internalID: -8869388718214571834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_18
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 791
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b31f6eadacba9180800000000000000
+      internalID: -9107759842261527632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_19
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 724
+        width: 23
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763e56141f3067020800000000000000
+      internalID: 2339061391184749415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_20
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 517
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160c2eff6cc5e3240800000000000000
+      internalID: 4773354664825634913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_21
+      rect:
+        serializedVersion: 2
+        x: 1430
+        y: 498
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4676c5502e6e0170800000000000000
+      internalID: 8146569861116884554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_22
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 483
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a156120d351a300800000000000000
+      internalID: 261582406742776476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_23
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 417
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3da024ea4253700800000000000000
+      internalID: 519361662882075612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_24
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 427
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871a655708368c120800000000000000
+      internalID: 2434305001969328504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_25
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 71
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81497df3f411bd320800000000000000
+      internalID: 2583677843298292760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_26
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 44
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5270118a5f6db13b0800000000000000
+      internalID: -5540598565974243547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_27
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 71
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d856e4fb4ded4380800000000000000
+      internalID: -8985264771047204649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_28
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 65
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6880b04e92d568da0800000000000000
+      internalID: -5942960223767820154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_29
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 62
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79241944e6f3b5480800000000000000
+      internalID: -8909457694993071465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_30
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 60
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a37b600fd5a3a470800000000000000
+      internalID: 8404743706806809513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_31
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 28
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b70c4a34f93995c0800000000000000
+      internalID: -4208268655688153166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_32
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 45
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccba1f3067666fe60800000000000000
+      internalID: 7995690845501238220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_33
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29de1649e00709510800000000000000
+      internalID: 1553865079364119954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_34
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 49
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41bd4d4cda5f5800800000000000000
+      internalID: 603300777327178058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_35
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 17
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3f9cff21ea3d1b0800000000000000
+      internalID: -5632967312286288939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Caixa de Suprimentos em Pixel Art_36
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 27
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8dc67f2124424d0800000000000000
+      internalID: -3160328389279295281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Caixa de Suprimentos em Pixel Art_0: 279962777686127428
+      Caixa de Suprimentos em Pixel Art_1: -8313406286031941090
+      Caixa de Suprimentos em Pixel Art_10: -7687010275814438033
+      Caixa de Suprimentos em Pixel Art_11: 2412863746459277083
+      Caixa de Suprimentos em Pixel Art_12: 6554940169365732421
+      Caixa de Suprimentos em Pixel Art_13: -2777458477261037972
+      Caixa de Suprimentos em Pixel Art_14: -3393245090153190223
+      Caixa de Suprimentos em Pixel Art_15: 7702738975174567587
+      Caixa de Suprimentos em Pixel Art_16: -5015713108207920919
+      Caixa de Suprimentos em Pixel Art_17: -8869388718214571834
+      Caixa de Suprimentos em Pixel Art_18: -9107759842261527632
+      Caixa de Suprimentos em Pixel Art_19: 2339061391184749415
+      Caixa de Suprimentos em Pixel Art_2: -8278740144317629397
+      Caixa de Suprimentos em Pixel Art_20: 4773354664825634913
+      Caixa de Suprimentos em Pixel Art_21: 8146569861116884554
+      Caixa de Suprimentos em Pixel Art_22: 261582406742776476
+      Caixa de Suprimentos em Pixel Art_23: 519361662882075612
+      Caixa de Suprimentos em Pixel Art_24: 2434305001969328504
+      Caixa de Suprimentos em Pixel Art_25: 2583677843298292760
+      Caixa de Suprimentos em Pixel Art_26: -5540598565974243547
+      Caixa de Suprimentos em Pixel Art_27: -8985264771047204649
+      Caixa de Suprimentos em Pixel Art_28: -5942960223767820154
+      Caixa de Suprimentos em Pixel Art_29: -8909457694993071465
+      Caixa de Suprimentos em Pixel Art_3: 6325303025085406909
+      Caixa de Suprimentos em Pixel Art_30: 8404743706806809513
+      Caixa de Suprimentos em Pixel Art_31: -4208268655688153166
+      Caixa de Suprimentos em Pixel Art_32: 7995690845501238220
+      Caixa de Suprimentos em Pixel Art_33: 1553865079364119954
+      Caixa de Suprimentos em Pixel Art_34: 603300777327178058
+      Caixa de Suprimentos em Pixel Art_35: -5632967312286288939
+      Caixa de Suprimentos em Pixel Art_36: -3160328389279295281
+      Caixa de Suprimentos em Pixel Art_4: -1246054301175358490
+      Caixa de Suprimentos em Pixel Art_5: 7961610897021921953
+      Caixa de Suprimentos em Pixel Art_6: 6809086032486973413
+      Caixa de Suprimentos em Pixel Art_7: 3054075472992751650
+      Caixa de Suprimentos em Pixel Art_8: -1159508078002585927
+      Caixa de Suprimentos em Pixel Art_9: -5378756075003867747
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
