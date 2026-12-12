@@ -10,6 +10,7 @@ public sealed class PhaseEntry : MonoBehaviour
 
     public Player Player { get; private set; }
 
+    // Cria o jogador na entrada da fase e recupera os dados trazidos da fase anterior.
     private void Awake()
     {
         Vector3 position = transform.position;
@@ -20,6 +21,7 @@ public sealed class PhaseEntry : MonoBehaviour
         Player.RestoreTransfer();
     }
 
+    // Ativa a sobrevivência, configura os limites de movimento e posiciona a câmera.
     private void Start()
     {
         Player.EnableSurvival();
@@ -30,6 +32,7 @@ public sealed class PhaseEntry : MonoBehaviour
         LateUpdate();
     }
 
+    // Acompanha o jogador com a câmera sem revelar a área abaixo do cenário.
     private void LateUpdate()
     {
         if (Player == null)

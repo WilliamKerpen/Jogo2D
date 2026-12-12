@@ -5,20 +5,25 @@ public sealed class SupplyMission : MonoBehaviour
 {
     [SerializeField] private Player player;
     [SerializeField] private SpriteRenderer[] crates;
+    [SerializeField] private AudioClip cratePickupSound;
     [SerializeField] private SpriteRenderer water;
     [SerializeField] private SpriteRenderer food;
     [SerializeField] private string completionScene;
     [SerializeField] private float exitX;
 
     private int collected;
+    private AudioSource pickupAudio;
     private bool completed;
     private bool atExit;
     private ItemPickup waterPickup;
     private ItemPickup foodPickup;
 
+    // Ativa a sobrevivência, prepara o áudio e restaura os itens e as caixas conforme o salvamento.
     private void Start()
     {
         player.EnableSurvival();
+        pickupAudio = gameObject.AddComponent<AudioSource>();
+        pickupAudio.playOnAwake = false;
         var checkpoint = player.RestoredCheckpoint;
         waterPickup = PlacePickup(water, ItemType.Water, checkpoint?.WaterCollected == true);
         foodPickup = PlacePickup(food, ItemType.Food, checkpoint?.FoodCollected == true);
@@ -36,6 +41,7 @@ public sealed class SupplyMission : MonoBehaviour
         UpdateMissionText();
     }
 
+    // Registra cada caixa alcançada, toca o som de coleta e libera a transição ao chegar à saída com todas as caixas.
     private void Update()
     {
         if (completed || !player.IsAlive || Time.timeScale == 0f)
@@ -50,12 +56,15 @@ public sealed class SupplyMission : MonoBehaviour
 
             crate.gameObject.SetActive(false);
             collected++;
+            if (cratePickupSound != null)
+                pickupAudio.PlayOneShot(cratePickupSound, 0.75f);
         }
 
         bool reachedExit = position.x >= exitX;
         if (reachedExit && collected == crates.Length)
         {
             completed = true;
+            player.PrepareTransfer();
             SceneManager.LoadScene(completionScene);
             return;
         }
@@ -67,6 +76,7 @@ public sealed class SupplyMission : MonoBehaviour
         UpdateMissionText();
     }
 
+    // Mostra o total coletado e orienta o jogador conforme a situação da saída.
     private void UpdateMissionText()
     {
         string progress = $"{collected}/{crates.Length}";
@@ -78,6 +88,7 @@ public sealed class SupplyMission : MonoBehaviour
         player.SetMissionText(message);
     }
 
+    // Registra quais caixas, alimentos e bebidas já foram coletados.
     internal void SaveProgress(GameSave.Checkpoint checkpoint)
     {
         checkpoint.Crates = System.Array.ConvertAll(crates, crate => !crate.gameObject.activeSelf);
@@ -85,6 +96,7 @@ public sealed class SupplyMission : MonoBehaviour
         checkpoint.FoodCollected = foodPickup == null;
     }
 
+    // Substitui a imagem do cenário por um item coletável se ele ainda estiver disponível.
     private static ItemPickup PlacePickup(SpriteRenderer source, ItemType type, bool alreadyCollected)
     {
         if (source == null)

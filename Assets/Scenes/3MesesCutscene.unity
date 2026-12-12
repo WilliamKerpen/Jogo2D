@@ -165,7 +165,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SceneCard
   title:
   subtitle:
-  nextScene: Menu
+  nextScene: TituloFase5
+  firstMusic: {fileID: 8300000, guid: 831819afc24148ccb958336dd3454762, type: 3}
   firstImage: {fileID: 2800000, guid: c6fca87f49c815e49aad564f7d23d1e9, type: 3}
   secondImage: {fileID: 0}
 --- !u!1660057539 &9223372036854775807

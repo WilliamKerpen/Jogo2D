@@ -7,7 +7,6 @@ using UnityEngine.UI;
 public sealed class CutsceneManage : MonoBehaviour
 {
     [SerializeField] private Image illustration;
-    [SerializeField] private Text objective;
     [SerializeField] private Sprite message;
     [SerializeField] private Sprite listening;
     [SerializeField] private Sprite scare;
@@ -17,10 +16,11 @@ public sealed class CutsceneManage : MonoBehaviour
     [SerializeField] private AudioClip screams;
     [SerializeField] private AudioClip windowOpening;
     [SerializeField] private AudioClip horrorTheme;
-    [SerializeField] private string nextScene = "Fase1";
+    [SerializeField] private string nextScene = "TituloFase1";
 
     private bool continueRequested;
 
+    // Sincroniza as imagens e os sons da introdução com os cliques em Continuar e abre a próxima cena.
     private IEnumerator Start()
     {
         Cursor.visible = true;
@@ -48,20 +48,17 @@ public sealed class CutsceneManage : MonoBehaviour
         Show(scare);
         yield return WaitForContinue();
 
-        illustration.enabled = false;
-        audioSource.Stop();
-        objective.enabled = true;
-        yield return WaitForContinue();
-
         SceneManager.LoadScene(nextScene);
     }
 
+    // Descarta o clique anterior e aguarda um novo pedido para avançar.
     private IEnumerator WaitForContinue()
     {
         continueRequested = false;
         yield return new WaitUntil(() => continueRequested);
     }
 
+    // Troca a ilustração da introdução e a torna visível.
     private void Show(Sprite sprite)
     {
         illustration.sprite = sprite;

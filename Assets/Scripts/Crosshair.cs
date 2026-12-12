@@ -14,6 +14,7 @@ public class Crosshair : MonoBehaviour
 
     private Player.WeaponType lastWeapon;
 
+    // Cria as duas texturas de mira e aplica o cursor da arma inicial.
     void Start()
     {
         // Create cursor textures
@@ -25,6 +26,7 @@ public class Crosshair : MonoBehaviour
         UpdateCursor();
     }
 
+    // Verifica se a arma mudou antes de atualizar o cursor.
     void Update()
     {
         // Check if the selected weapon has changed
@@ -35,6 +37,7 @@ public class Crosshair : MonoBehaviour
         }
     }
 
+    // Seleciona o cursor correspondente à arma equipada.
     void UpdateCursor()
     {
         // Change the cursor based on the selected weapon
@@ -72,6 +75,7 @@ public class Crosshair : MonoBehaviour
         }
     }
 
+    // Desenha a mira pixel a pixel e inclui as linhas laterais quando solicitado.
     Texture2D CreateCrosshair(bool showLines)
     {
         // Create a transparent cursor texture
@@ -131,6 +135,7 @@ public class Crosshair : MonoBehaviour
         return texture;
     }
 
+    // Restaura o cursor padrão e libera as texturas criadas para a mira.
     void OnDestroy()
     {
         // Restore the default cursor

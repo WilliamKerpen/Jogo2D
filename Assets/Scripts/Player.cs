@@ -72,7 +72,32 @@ public class Player : MonoBehaviour
     public IReadOnlyList<SurvivalItem> Backpack => backpack;
     public string PickupHint { get; private set; }
     internal GameSave.Checkpoint RestoredCheckpoint { get; private set; }
+    internal FamilyEscort Family { get; private set; }
 
+    // Vincula ao jogador o grupo de acompanhantes da fase.
+    internal void SetFamily(FamilyEscort family) => Family = family;
+
+    // Ajusta a posição informada aos limites da área de movimento da rua.
+    internal Vector2 ClampStreetPosition(Vector2 position)
+    {
+        if (movementBounds is Rect bounds)
+        {
+            position.x = Mathf.Clamp(position.x, bounds.xMin, bounds.xMax);
+            position.y = Mathf.Clamp(position.y, bounds.yMin, bounds.yMax);
+        }
+        return position;
+    }
+
+    // Envia a vida atual e máxima das acompanhantes para as barras da interface.
+    internal void SetFamilyHealth(int wife, int wifeMaximum, int daughter, int daughterMaximum)
+    {
+        hud.SetFamilyHealth(wife, wifeMaximum, daughter, daughterMaximum);
+    }
+
+    // Encerra a partida ao aplicar ao jogador o dano equivalente à vida restante.
+    internal void FailEscort() => ApplyDamage(health);
+
+    // Atualiza a orientação da missão exibida na tela.
     public void SetMissionText(string text)
     {
         hud.SetMissionText(text);
@@ -83,6 +108,7 @@ public class Player : MonoBehaviour
     public bool IsAlive => health > 0;
     internal PhaseAudio Audio { get; private set; }
 
+    // Obtém os componentes do personagem e a câmera e registra a vida máxima inicial.
     private void Awake()
     {
         body = GetComponent<Rigidbody2D>();
@@ -94,6 +120,7 @@ public class Player : MonoBehaviour
         maxHealth = health;
     }
 
+    // Cria a interface de sobrevivência e recupera a posição, os atributos e a mochila de uma partida carregada.
     public void EnableSurvival()
     {
         if (hud != null)
@@ -114,6 +141,7 @@ public class Player : MonoBehaviour
         }
     }
 
+    // Cria um objeto que preserva os dados do jogador durante a troca de cena.
     public void PrepareTransfer()
     {
         var transfer = new GameObject("Transferencia entre fases").AddComponent<PhaseTransfer>();
@@ -121,6 +149,7 @@ public class Player : MonoBehaviour
         DontDestroyOnLoad(transfer.gameObject);
     }
 
+    // Reúne os atributos, os itens, a seleção de equipamento e a direção do personagem para transferência ou salvamento.
     internal TransferState GetTransferState()
     {
         return new TransferState
@@ -138,6 +167,7 @@ public class Player : MonoBehaviour
         };
     }
 
+    // Recupera os dados da fase anterior e remove o objeto que os transportou.
     public void RestoreTransfer()
     {
         var handoff = FindAnyObjectByType<PhaseTransfer>();
@@ -148,13 +178,15 @@ public class Player : MonoBehaviour
         Destroy(handoff.gameObject);
     }
 
+    // Restaura os atributos e a mochila e reconecta os equipamentos aos itens pelos índices salvos.
     private void ApplyTransferState(TransferState transfer)
     {
         health = transfer.Health;
         maxHealth = transfer.MaxHealth;
         Food = transfer.Food;
         Water = transfer.Water;
-        deprivationTime = transfer.DeprivationTime;
+        // Salvamentos antigos usavam intervalos de três segundos. Preserve só a fração do segundo.
+        deprivationTime = transfer.DeprivationTime % 1f;
         backpack.Clear();
         backpack.AddRange(transfer.Backpack);
         CarriedWeight = 0f;
@@ -166,6 +198,7 @@ public class Player : MonoBehaviour
         sprite.flipX = transfer.FacingLeft;
     }
 
+    // Retorna o item equipado do tipo solicitado ou nulo quando não há item associado.
     public SurvivalItem EquippedItem(WeaponType weapon)
     {
         return weapon switch
@@ -176,6 +209,7 @@ public class Player : MonoBehaviour
         };
     }
 
+    // Equipa o item selecionado ou aplica seu efeito e remove o consumível usado da mochila.
     public void UseItem(SurvivalItem item)
     {
         if (!IsAlive)
@@ -189,7 +223,7 @@ public class Player : MonoBehaviour
             case ItemType.Food when Food < NeedMaximum:
                 Food = Mathf.Min(NeedMaximum, Food + item.Effect);
                 break;
-            case ItemType.Medkit when Heal(item.Effect):
+            case ItemType.Medkit when Family?.TryHeal(item.Effect, (float)health / maxHealth) == true || Heal(item.Effect):
                 break;
             case ItemType.Crowbar:
             case ItemType.Pistol:
@@ -202,6 +236,7 @@ public class Player : MonoBehaviour
         RemoveItem(item);
     }
 
+    // Solta o item à frente do personagem e ajusta a seleção se ele estava equipado.
     public void DropItem(SurvivalItem item)
     {
         if (!IsAlive)
@@ -220,6 +255,7 @@ public class Player : MonoBehaviour
             currentWeapon = WeaponType.Fist;
     }
 
+    // Associa o item ao tipo de equipamento correspondente e o seleciona para uso.
     private void Equip(SurvivalItem item)
     {
         if (item.Type == ItemType.Crowbar)
@@ -234,30 +270,33 @@ public class Player : MonoBehaviour
         }
     }
 
+    // Retira o item da mochila e desconta seu peso do total carregado.
     private void RemoveItem(SurvivalItem item)
     {
         backpack.Remove(item);
         CarriedWeight -= item.Weight;
     }
 
+    // O jogador perde um ponto de vida por segundo se qualquer reserva estiver em 10 ou menos.
     private void UpdateSurvival()
     {
         Food = Mathf.Max(0, Food - Time.deltaTime * 0.35f);
         Water = Mathf.Max(0, Water - Time.deltaTime * 0.55f);
-        if (Food > 0 || Water > 0)
+        if (Food > 10f && Water > 10f)
         {
             deprivationTime = 0f;
             return;
         }
 
         deprivationTime += Time.deltaTime;
-        if (deprivationTime >= 3f)
+        if (deprivationTime >= 1f)
         {
-            deprivationTime -= 3f;
-            ApplyDamage(5);
+            deprivationTime -= 1f;
+            ApplyDamage(1);
         }
     }
 
+    // Localiza o item mais próximo, informa se há espaço na mochila e trata a coleta pela tecla E.
     private void UpdatePickup()
     {
         PickupHint = string.Empty;
@@ -288,7 +327,13 @@ public class Player : MonoBehaviour
         }
 
         PickupHint = $"[E] Coletar {item.Name}";
+#if UNITY_WEBGL
+        if (hud.TouchControls != null)
+            PickupHint = $"Coletar {item.Name}";
+        if (hud.TouchControls?.CollectRequested != true && Keyboard.current?.eKey.wasPressedThisFrame != true)
+#else
         if (Keyboard.current?.eKey.wasPressedThisFrame != true)
+#endif
             return;
 
         backpack.Add(item);
@@ -298,22 +343,26 @@ public class Player : MonoBehaviour
         PickupHint = string.Empty;
     }
 
+    // Remove a interface de sobrevivência criada para este jogador.
     private void OnDestroy()
     {
         if (hud != null)
             Destroy(hud.gameObject);
     }
 
+    // Define a área retangular em que o jogador pode se mover.
     public void SetMovementBounds(Rect bounds)
     {
         movementBounds = bounds;
     }
 
+    // Indica o caminho que orienta o movimento em trechos inclinados.
     public void SetGroundPath(GroundPath path)
     {
         groundPath = path;
     }
 
+    // Controla a duração das ações, processa os comandos e sincroniza as animações enquanto o jogo está ativo.
     private void Update()
     {
         if (Time.timeScale == 0f)
@@ -338,6 +387,10 @@ public class Player : MonoBehaviour
         }
 
         UpdateCombat();
+#if UNITY_WEBGL
+        if (hud != null && hud.TouchControls != null)
+            hud.TouchControls.ClearRequests();
+#endif
 
         anim.SetBool("IsMoving", movement.sqrMagnitude > 0f);
         anim.SetBool("IsPunching", action == ActionState.Punch);
@@ -346,6 +399,7 @@ public class Player : MonoBehaviour
         anim.SetBool("IsHit", action == ActionState.Hit);
     }
 
+    // Lê a direção pelo teclado ou pelo controle e orienta o personagem conforme o movimento horizontal.
     private void ReadMovement()
     {
         var keyboard = Keyboard.current;
@@ -361,33 +415,79 @@ public class Player : MonoBehaviour
         if (movement == Vector2.zero && Gamepad.current != null)
             movement = Gamepad.current.leftStick.ReadValue();
 
+#if UNITY_WEBGL
+        if (hud != null && hud.TouchControls != null && hud.TouchControls.Movement != Vector2.zero)
+            movement = hud.TouchControls.Movement;
+#endif
         Face(movement.x);
     }
 
+    // Processa as teclas numéricas e a roda do mouse para selecionar um equipamento disponível.
     private void SelectWeapon()
     {
         var keyboard = Keyboard.current;
-        if (keyboard == null)
-            return;
-
-        if (keyboard.digit1Key.wasPressedThisFrame)
+        if (keyboard?.digit1Key.wasPressedThisFrame == true)
             currentWeapon = WeaponType.Fist;
-        else if (keyboard.digit2Key.wasPressedThisFrame && EquippedItem(WeaponType.Crowbar) != null)
+        else if (keyboard?.digit2Key.wasPressedThisFrame == true && EquippedItem(WeaponType.Crowbar) != null)
             currentWeapon = WeaponType.Crowbar;
-        else if (keyboard.digit3Key.wasPressedThisFrame && EquippedItem(WeaponType.Pistol) != null)
+        else if (keyboard?.digit3Key.wasPressedThisFrame == true && EquippedItem(WeaponType.Pistol) != null)
             currentWeapon = WeaponType.Pistol;
+        else
+        {
+            float scroll = Mouse.current?.scroll.ReadValue().y ?? 0f;
+            if (scroll != 0f)
+                CycleWeapon(scroll > 0f ? 1 : -1);
+        }
     }
 
+    // Percorre os espaços de equipamento na direção escolhida, pula os vazios e volta ao início ao completar a volta.
+    private void CycleWeapon(int direction)
+    {
+        const int slotCount = (int)WeaponType.Pistol + 1;
+        int slot = (int)currentWeapon;
+        for (int i = 1; i < slotCount; i++)
+        {
+            slot = (slot + direction + slotCount) % slotCount;
+            var weapon = (WeaponType)slot;
+            if (weapon == WeaponType.Fist || EquippedItem(weapon) != null)
+            {
+                currentWeapon = weapon;
+                return;
+            }
+        }
+    }
+
+    // Separa os cliques na interface dos comandos de combate e atualiza o alvo, a mira e a ação do jogador.
     private void UpdateCombat()
     {
         var mouse = Mouse.current;
         Zombie target = null;
         Vector2? reticle = null;
-        if (IsAlive && mouse != null && worldCamera != null)
+        bool hasPointer = mouse != null;
+#if UNITY_WEBGL
+        var touch = hud != null ? hud.TouchControls : null;
+        hasPointer |= touch != null;
+#endif
+        if (IsAlive && hasPointer && worldCamera != null)
         {
-            var cursor = mouse.position.ReadValue();
-            bool overUi = hud != null && hud.HandlePointer(cursor, mouse.leftButton.wasPressedThisFrame,
-                mouse.rightButton.wasPressedThisFrame);
+            Vector2 cursor;
+            bool pressed;
+            bool overUi;
+#if UNITY_WEBGL
+            if (touch != null)
+            {
+                // A interface já filtrou os toques. Ignore o clique de mouse simulado pelo navegador.
+                cursor = touch.AttackPoint.GetValueOrDefault();
+                pressed = touch.AttackPoint.HasValue;
+                overUi = !pressed;
+            }
+            else
+#endif
+            {
+                cursor = mouse.position.ReadValue();
+                pressed = mouse.leftButton.wasPressedThisFrame;
+                overUi = hud != null && hud.HandlePointer(cursor, pressed, mouse.rightButton.wasPressedThisFrame);
+            }
             if (!overUi)
             {
                 var pointer = (Vector2)worldCamera.ScreenToWorldPoint(cursor);
@@ -398,15 +498,20 @@ public class Player : MonoBehaviour
                 if (pistol)
                 {
                     var weapon = EquippedItem(WeaponType.Pistol);
+#if UNITY_WEBGL
+                    if (touch != null && action == ActionState.None)
+                        Face(direction.x);
+#endif
                     bool inFront = direction != Vector2.zero && (sprite.flipX ? direction.x <= 0 : direction.x >= 0);
                     if (inFront)
                     {
                         var impact = AimShot(origin, direction, offset.magnitude, out var aimedZombie);
                         reticle = impact;
+                        bool triggerPressed = action == ActionState.None && pressed;
                         if (weapon != null && weapon.Ammo > 0)
                         {
                             target = aimedZombie;
-                            if (action == ActionState.None && mouse.leftButton.wasPressedThisFrame)
+                            if (triggerPressed)
                             {
                                 weapon.Ammo--;
                                 Audio?.PlayAttack(currentWeapon);
@@ -414,6 +519,10 @@ public class Player : MonoBehaviour
                                 StartAction(ActionState.Shoot, shootDuration);
                                 target?.TakeDamage(60);
                             }
+                        }
+                        else if (weapon != null && triggerPressed)
+                        {
+                            Audio?.PlayEmptyPistol();
                         }
                     }
                 }
@@ -426,7 +535,7 @@ public class Player : MonoBehaviour
                     target = FindMeleeTarget(pointer, crowbar ? 2.35f : 2f, out var vehicleHit);
                     if (vehicleHit != null)
                         target = null;
-                    if (action == ActionState.None && mouse.leftButton.wasPressedThisFrame)
+                    if (action == ActionState.None && pressed)
                     {
                         Face(target != null ? target.transform.position.x - body.position.x : direction.x);
                         movement = Vector2.zero;
@@ -474,6 +583,7 @@ public class Player : MonoBehaviour
         }
     }
 
+    // Calcula o ponto de impacto no cenário e identifica o primeiro zumbi vivo na trajetória até um obstáculo.
     private Vector2 AimShot(Vector2 origin, Vector2 direction, float cursorDistance, out Zombie target)
     {
         target = null;
@@ -496,6 +606,7 @@ public class Player : MonoBehaviour
         return origin + direction * Mathf.Min(ShotRange, cursorDistance);
     }
 
+    // Procura um zumbi ou veículo sob o ponteiro dentro do alcance da ação selecionada.
     private Zombie FindMeleeTarget(Vector2 pointer, float range, out Collider2D vehicleHit)
     {
         vehicleHit = null;
@@ -537,18 +648,21 @@ public class Player : MonoBehaviour
         return nearest;
     }
 
+    // Vira o sprite para a esquerda ou para a direita conforme a direção horizontal.
     private void Face(float x)
     {
         if (Mathf.Abs(x) > 0.01f)
             sprite.flipX = x < 0f;
     }
 
+    // Registra a ação do personagem e o tempo que falta para ela terminar.
     private void StartAction(ActionState next, float duration)
     {
         action = next;
         actionTime = duration;
     }
 
+    // Calcula a próxima posição do corpo físico respeitando o trajeto ou os limites da fase.
     private void FixedUpdate()
     {
         var displacement = movement * speed * Time.fixedDeltaTime;
@@ -557,15 +671,15 @@ public class Player : MonoBehaviour
         {
             next = groundPath.Move(body.position, displacement);
         }
-        else if (movementBounds is Rect bounds)
+        else
         {
-            next.x = Mathf.Clamp(next.x, bounds.xMin, bounds.xMax);
-            next.y = Mathf.Clamp(next.y, bounds.yMin, bounds.yMax);
+            next = ClampStreetPosition(next);
         }
 
         body.MovePosition(next);
     }
 
+    // Ignora novos golpes durante a reação ao dano e interrompe o movimento ao receber um golpe válido.
     public void TakeDamage(int damage)
     {
         if (!IsAlive || action == ActionState.Hit)
@@ -576,6 +690,7 @@ public class Player : MonoBehaviour
         StartAction(ActionState.Hit, hitDuration);
     }
 
+    // Desconta a vida, reproduz o som de dano e inicia a sequência de morte quando a vida acaba.
     private void ApplyDamage(int damage)
     {
         health = Mathf.Max(0, health - damage);
@@ -587,12 +702,14 @@ public class Player : MonoBehaviour
         }
     }
 
+    // Aguarda a reação final do personagem e carrega a tela de morte configurada para a fase.
     private IEnumerator ShowDeath()
     {
         yield return new WaitForSecondsRealtime(0.7f);
         SceneManager.LoadScene(deathScene);
     }
 
+    // Recupera vida até o máximo e informa se foi possível curar o jogador.
     public bool Heal(int amount)
     {
         if (!IsAlive || health >= maxHealth)

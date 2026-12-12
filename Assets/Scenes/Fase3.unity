@@ -3079,7 +3079,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7611c88985924108bdf4301837d3f63a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PhaseExit
-  titleScene: Fase4
+  titleScene: TituloFase4
 --- !u!114 &1900000010
 MonoBehaviour:
   m_ObjectHideFlags: 0

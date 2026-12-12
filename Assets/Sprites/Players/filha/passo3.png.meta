@@ -1,0 +1,31 @@
+fileFormatVersion: 2
+guid: 8acd399101164d53865e56199e41c021
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    enableMipMap: 0
+    sRGBTexture: 1
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  maxTextureSize: 2048
+  spriteMode: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.523, y: 0.097222}
+  spritePixelsToUnits: 445.384615
+  textureType: 8
+  textureShape: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    spriteID: 900fdd69713a4055b9d6eb00725cf21b
+    nameFileIdTable: {}

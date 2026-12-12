@@ -61,6 +61,7 @@ public sealed class ZombieSpawner : MonoBehaviour
     private int nextEncounter;
     private float nextPathRespawn;
 
+    // Prepara os recursos visuais e configura a geração de zumbis conforme o cenário e o progresso salvo.
     private void Start()
     {
         if (outlineShader != null)
@@ -98,6 +99,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         lastSpawn = Time.time;
     }
 
+    // Decide quando gerar zumbis no caminho ou na rua respeitando os intervalos e o limite de inimigos ativos.
     private void Update()
     {
         if (Time.timeScale == 0f || !player.IsAlive)
@@ -133,6 +135,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         }
     }
 
+    // Procura a imagem do tipo de item na lista de recompensas possíveis.
     internal Sprite ItemIcon(ItemType type)
     {
         foreach (var drop in drops)
@@ -144,6 +147,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         return null;
     }
 
+    // Guarda o próximo encontro e o avanço pela rua para retomar a partida.
     internal void SaveProgress(GameSave.Checkpoint checkpoint)
     {
         checkpoint.NextEncounter = nextEncounter;
@@ -151,18 +155,21 @@ public sealed class ZombieSpawner : MonoBehaviour
         checkpoint.StreetProgress = furthestStreetProgress;
     }
 
+    // Libera o material criado para destacar os zumbis selecionados.
     private void OnDestroy()
     {
         if (outlineMaterial != null)
             Destroy(outlineMaterial);
     }
 
+    // Atualiza a câmera após o movimento do jogador nas fases sem caminho definido.
     private void LateUpdate()
     {
         if (groundPath == null)
             FollowPlayer();
     }
 
+    // Cria o próximo zumbi programado quando o ponto do encontro entra na área visível permitida.
     private void SpawnEncounter()
     {
         if (nextEncounter >= encounterPositions.Length)
@@ -184,6 +191,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         nextEncounter++;
     }
 
+    // Tenta repor um zumbi fora da tela e agenda a próxima tentativa conforme o resultado.
     private void RespawnOnPath()
     {
         float right = worldCamera.ViewportToWorldPoint(new Vector3(1.15f, 0.5f, 0f)).x;
@@ -203,6 +211,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         ? groundPath.EndX
         : Mathf.Min(groundPath.EndX, pathSpawnBarrier.bounds.min.x - 1f);
 
+    // Cria um zumbi no centro do caminho se houver espaço entre ele e os demais.
     private bool TryRespawnAt(float x)
     {
         var position = groundPath.CenterAt(x);
@@ -213,6 +222,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         return true;
     }
 
+    // Acompanha o jogador na horizontal e limita a câmera às bordas do cenário.
     private void FollowPlayer()
     {
         worldCamera.orthographicSize = Mathf.Min(cameraHeight, sceneryBounds.extents.x / worldCamera.aspect);
@@ -222,6 +232,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         worldCamera.transform.position = new Vector3(x, position.y, position.z);
     }
 
+    // Sorteia posições livres na parte visível da rua mantendo distância do jogador e de outros zumbis.
     private bool SpawnZombie()
     {
         var left = worldCamera.ViewportToWorldPoint(new Vector3(0.03f, 0.5f, 0f)).x;
@@ -244,6 +255,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         return false;
     }
 
+    // Cria o inimigo na posição escolhida e registra sua presença e o evento de derrota.
     private void CreateZombie(Vector2 position)
     {
         var appearance = zombies[Random.Range(0, zombies.Length)];
@@ -257,6 +269,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         alive.Add(enemy);
     }
 
+    // Retira o zumbi da lista de ativos, deixa o corpo no cenário e decide se haverá recompensa.
     private void OnZombieDefeated(Zombie zombie)
     {
         alive.Remove(zombie);
@@ -275,6 +288,7 @@ public sealed class ZombieSpawner : MonoBehaviour
             previousKillDroppedNothing = !TryDropItem(deathPosition, false, false);
     }
 
+    // Sorteia um item entre os permitidos conforme a frequência de cada um e tenta colocá-lo no chão.
     private bool TryDropItem(Vector2 position, bool weaponsOnly, bool skipFood)
     {
         int total = 0;
@@ -308,10 +322,12 @@ public sealed class ZombieSpawner : MonoBehaviour
         return false;
     }
 
+    // Verifica se o item atende aos filtros de equipamento e alimento do sorteio atual.
     private static bool CanDrop(Drop drop, bool weaponsOnly, bool skipFood) =>
         drop.sprite != null && drop.frequency > 0 && (!weaponsOnly || drop.IsWeapon)
         && (!skipFood || drop.type != ItemType.Food);
 
+    // Exibe a imagem do zumbi caído na posição e na direção em que ele morreu.
     private void LeaveCorpse(Zombie zombie, Vector3 deathPosition)
     {
         var corpse = zombie.CorpseSprite;
@@ -330,6 +346,7 @@ public sealed class ZombieSpawner : MonoBehaviour
         visual.sortingOrder = groundPath == null ? 0 : 1;
     }
 
+    // Configura o material, a ordem de desenho e o ponto de referência do sprite.
     private void SetVisual(SpriteRenderer visual)
     {
         visual.sharedMaterial = backgrounds[0].sharedMaterial;

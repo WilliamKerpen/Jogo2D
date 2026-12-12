@@ -164,7 +164,7 @@ MonoBehaviour:
   m_Name:
   m_EditorClassIdentifier: Assembly-CSharp::SceneCard
   title: Fase 2
-  subtitle: Suba até o apartamento
+  subtitle: Suba até seu apartamento
   nextScene: Fase2
   firstImage: {fileID: 0}
   secondImage: {fileID: 0}

@@ -8,6 +8,7 @@ internal sealed class GameMenuPanel
     private readonly Font font;
     internal GameObject Root { get; }
 
+    // Monta o painel de diálogo com fundo e título dentro do elemento indicado.
     internal GameMenuPanel(RectTransform parent, Font font, string title)
     {
         this.font = font;
@@ -20,12 +21,14 @@ internal sealed class GameMenuPanel
         Label(title, 0.83f, 0.97f, 32, FontStyle.Bold);
     }
 
+    // Cria um texto no intervalo vertical indicado do painel.
     internal Text Label(string text, float bottom, float top, int size, FontStyle style = FontStyle.Normal)
     {
         return SceneCard.CreateLabel(panel, font, text, new Vector2(0.06f, bottom),
             new Vector2(0.94f, top), size, style);
     }
 
+    // Cria um botão no painel e associa a ação que o clique executa.
     internal Button Button(string caption, float bottom, UnityAction action)
     {
         return SceneCard.AddButton(panel, font, caption, action,

@@ -21,6 +21,7 @@ public sealed class SurvivalItem
         _ => Type.ToString()
     };
 
+    // Registra o tipo, o ícone, o efeito e o peso do item.
     public SurvivalItem(ItemType type, Sprite icon, int effect, float weight)
     {
         Type = type;
@@ -40,6 +41,7 @@ public sealed class ItemPickup : MonoBehaviour
 
     public SurvivalItem Item { get; private set; }
 
+    // Cria o item no chão, ajusta o tamanho da imagem e configura a área de coleta.
     public static ItemPickup Spawn(SurvivalItem item, Vector2 position, Material material, int sortingLayer)
     {
         var icon = item.Icon;
@@ -71,6 +73,7 @@ public sealed class ItemPickup : MonoBehaviour
         return pickup;
     }
 
+    // Desativa a colisão para evitar outra coleta e remove o objeto da cena.
     public void Collect()
     {
         GetComponent<Collider2D>().enabled = false;

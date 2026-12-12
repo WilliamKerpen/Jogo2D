@@ -23,6 +23,8 @@ internal static class GameSave
         public int NextEncounter;
         public float StreetStartX;
         public float StreetProgress;
+        public int[] FamilyHealth;
+        public Vector2[] FamilyPositions;
     }
 
     [Serializable]
@@ -34,12 +36,14 @@ internal static class GameSave
         public float Weight;
     }
 
+    // Limpa o carregamento pendente e gera um identificador para a nova partida.
     internal static void BeginRun()
     {
         pending = null;
         runId = Guid.NewGuid().ToString("N");
     }
 
+    // Reúne os dados do jogador, dos itens e das missões e grava a partida em formato JSON.
     internal static void Write(Player player)
     {
         runId ??= Guid.NewGuid().ToString("N");
@@ -56,10 +60,12 @@ internal static class GameSave
         };
         UnityEngine.Object.FindAnyObjectByType<SupplyMission>()?.SaveProgress(checkpoint);
         UnityEngine.Object.FindAnyObjectByType<ZombieSpawner>()?.SaveProgress(checkpoint);
+        player.Family?.SaveProgress(checkpoint);
         PlayerPrefs.SetString(Slot, JsonUtility.ToJson(checkpoint));
         PlayerPrefs.Save();
     }
 
+    // Lê o salvamento local e retorna nulo se os dados estiverem ausentes ou forem inválidos.
     internal static Checkpoint Read()
     {
         if (!PlayerPrefs.HasKey(Slot))
@@ -79,6 +85,7 @@ internal static class GameSave
         }
     }
 
+    // Reserva os dados para restauração e abre a cena em que a partida foi salva.
     internal static void Load(Checkpoint checkpoint)
     {
         pending = checkpoint;
@@ -86,6 +93,7 @@ internal static class GameSave
         SceneManager.LoadScene(checkpoint.Scene);
     }
 
+    // Entrega os dados pendentes uma única vez e apenas à cena correspondente.
     internal static Checkpoint TakePending(string scene)
     {
         if (pending == null || pending.Scene != scene)
@@ -96,6 +104,7 @@ internal static class GameSave
         return checkpoint;
     }
 
+    // Apaga o salvamento se ele pertencer à partida encerrada e prepara uma nova partida.
     internal static void EndRun()
     {
         if (!string.IsNullOrEmpty(runId) && Read()?.RunId == runId)

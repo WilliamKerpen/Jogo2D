@@ -49,6 +49,7 @@ MonoBehaviour:
   punch: {fileID: 8300000, guid: 1b71c947336d48818b46f00d29fab360, type: 3}
   crowbar: {fileID: 8300000, guid: 463b63f2ec0047bab03a8612f4ed6e7b, type: 3}
   pistol: {fileID: 8300000, guid: ae5c57d1024a49e3b61b0885fcb7915f, type: 3}
+  emptyPistol: {fileID: 8300000, guid: d5411e3921644ca4b192f44c1e9a6001, type: 3}
   playerDamage: {fileID: 8300000, guid: df54951c7cff48fd95b3c77e11ad0a10, type: 3}
   zombieVoice: {fileID: 8300000, guid: b5b85149748643cab6018e1160c233d2, type: 3}
   zombieDeath: {fileID: 8300000, guid: c5ea1491964944898d88edddf92ec656, type: 3}

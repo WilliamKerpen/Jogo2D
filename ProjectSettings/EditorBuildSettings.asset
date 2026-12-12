@@ -38,5 +38,32 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/3MesesCutscene.unity
     guid: b9921adfdb80752478290fe57466df4e
+  - enabled: 1
+    path: Assets/Scenes/Fase5.unity
+    guid: bd34486e4b09e714d84b091fc2cecde8
+  - enabled: 1
+    path: Assets/Scenes/CutsceneFinal.unity
+    guid: 5d5ad62cb9bb423db330a86698440f83
+  - enabled: 1
+    path: Assets/Scenes/Creditos.unity
+    guid: bafa21d569ca4cd3990529e64c6ea217
+  - enabled: 1
+    path: Assets/Scenes/MorteFase5.unity
+    guid: 88c2a3917da94c0b8afbbd24b721e593
+  - enabled: 1
+    path: Assets/Scenes/TituloFase1.unity
+    guid: 5165727c3ebb4594a63c55143b0f4226
+  - enabled: 1
+    path: Assets/Scenes/TituloFase3.unity
+    guid: 329eae156e7b4633a3b4db24d0953387
+  - enabled: 1
+    path: Assets/Scenes/TituloFase4.unity
+    guid: 660115f983cf43a281c67f9d1e2f9de6
+  - enabled: 1
+    path: Assets/Scenes/TituloFase5.unity
+    guid: 9cb256d91eb44c0b85b65c7497c7bce5
+  - enabled: 1
+    path: Assets/Scenes/Vitoria.unity
+    guid: 26d1ca9c5abf46bbb8204cdaffa22c5c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

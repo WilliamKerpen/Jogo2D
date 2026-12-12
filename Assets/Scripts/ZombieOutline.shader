@@ -39,6 +39,7 @@ Shader "Jogo2D/ZombieOutline"
                 float2 uv : TEXCOORD0;
             };
 
+            // Transforma a posição do vértice para a projeção da câmera e repassa as coordenadas da textura.
             Varyings Vert(Attributes input)
             {
                 Varyings output;
@@ -47,6 +48,7 @@ Shader "Jogo2D/ZombieOutline"
                 return output;
             }
 
+            // Aplica a cor do contorno respeitando a transparência de cada pixel do sprite.
             half4 Frag(Varyings input) : SV_Target
             {
                 half alpha = SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, input.uv).a;

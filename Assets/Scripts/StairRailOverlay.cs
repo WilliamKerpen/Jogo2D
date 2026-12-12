@@ -25,6 +25,7 @@ public sealed class StairRailOverlay : MonoBehaviour
     private Sprite rail;
     private Texture2D railTexture;
 
+    // Recorta o corrimão e seus postes da imagem da escada para desenhá-los à frente dos personagens.
     private void Awake()
     {
         var source = stairs[0].sprite;
@@ -65,6 +66,7 @@ public sealed class StairRailOverlay : MonoBehaviour
             overlay.sortingOrder = 2;
         }
 
+        // Copia os pixels entre as bordas superior e inferior de uma faixa inclinada.
         void CopyStrip(int left, int right, float topLeft, float topRight, float bottomLeft, float bottomRight)
         {
             for (int x = left; x < Mathf.Min(right, width); x++)
@@ -81,6 +83,7 @@ public sealed class StairRailOverlay : MonoBehaviour
         }
     }
 
+    // Libera o sprite e a textura gerados para o corrimão.
     private void OnDestroy()
     {
         Destroy(rail);

@@ -29,6 +29,7 @@ public sealed class Zombie : MonoBehaviour
     public Sprite CorpseSprite { get; private set; }
     public bool FacingLeft => visual.flipX;
 
+    // Verifica se o ponteiro está dentro dos limites usados para selecionar o zumbi.
     public bool IsNearCursor(Vector2 pointer)
     {
         var bounds = visual.bounds;
@@ -38,6 +39,7 @@ public sealed class Zombie : MonoBehaviour
 
     public event Action<Zombie> Defeated;
 
+    // Configura o alvo, as imagens, o movimento e os componentes necessários ao zumbi.
     public void Initialize(Player player, Sprite idleFrame, Sprite[] walkFrames, Sprite corpseSprite,
         float moveSpeed, Material outlineMaterial, GroundPath groundPath = null)
     {
@@ -70,6 +72,7 @@ public sealed class Zombie : MonoBehaviour
         target.Audio?.PlayZombieArrival();
     }
 
+    // Ajusta a área de seleção do zumbi à imagem exibida na animação.
     private void UpdateAimingCollider()
     {
         var bounds = visual.sprite.bounds;
@@ -78,6 +81,7 @@ public sealed class Zombie : MonoBehaviour
             bounds.center.y);
     }
 
+    // Registra se o zumbi está sob a mira e oculta o contorno quando ele deixa de ser alvo.
     public void SetTargeted(bool value)
     {
         targeted = value && IsAlive;
@@ -86,6 +90,7 @@ public sealed class Zombie : MonoBehaviour
                 edge.enabled = false;
     }
 
+    // Cria o contorno quando necessário e o sincroniza com a pose e a direção do zumbi selecionado.
     private void LateUpdate()
     {
         if (!targeted || !IsAlive || outlineMaterial == null)
@@ -118,6 +123,7 @@ public sealed class Zombie : MonoBehaviour
         }
     }
 
+    // Escolhe o alvo mais próximo entre o jogador e a família e controla a perseguição, os sons e os ataques.
     private void FixedUpdate()
     {
         if (target == null || !target.IsAlive || !IsAlive || Time.time < staggerUntil)
@@ -127,7 +133,13 @@ public sealed class Zombie : MonoBehaviour
             return;
         }
 
-        Vector2 offset = (Vector2)target.transform.position - body.position;
+        Vector2 targetPosition = target.transform.position;
+        var family = target.Family;
+        var companion = family?.ClosestTarget(body.position, (targetPosition - body.position).sqrMagnitude);
+        if (companion != null)
+            targetPosition = companion.Position;
+
+        Vector2 offset = targetPosition - body.position;
         if (Time.time >= nextVoice && offset.sqrMagnitude < 144f)
         {
             target.Audio?.PlayZombieVoice(offset.magnitude);
@@ -145,16 +157,19 @@ public sealed class Zombie : MonoBehaviour
             if (Time.time >= nextAttack)
             {
                 nextAttack = Time.time + AttackInterval;
-                target.TakeDamage(10);
+                if (companion != null)
+                    family.Damage(companion, 10);
+                else
+                    target.TakeDamage(10);
             }
             return;
         }
 
         float step = speed * Time.fixedDeltaTime;
-        var next = Vector2.MoveTowards(body.position, target.transform.position, step);
+        var next = Vector2.MoveTowards(body.position, targetPosition, step);
         if (groundPath != null)
         {
-            float targetDepth = target.transform.position.y - groundPath.CenterAt(target.transform.position.x).y;
+            float targetDepth = targetPosition.y - groundPath.CenterAt(targetPosition.x).y;
             float depth = body.position.y - groundPath.CenterAt(body.position.x).y;
             var pathOffset = new Vector2(offset.x, targetDepth - depth);
             next = groundPath.Move(body.position, Vector2.ClampMagnitude(pathOffset, step));
@@ -165,6 +180,7 @@ public sealed class Zombie : MonoBehaviour
         UpdateAimingCollider();
     }
 
+    // Reduz a vida, aplica a interrupção temporária quando solicitada e comunica a derrota do zumbi.
     public void TakeDamage(int amount, bool stagger = false)
     {
         if (health == 0)
